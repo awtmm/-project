@@ -1,0 +1,359 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+.contentCenter
+{
+	width: 1200px;
+	margin: 0px auto;
+}
+.father
+{
+	overflow-x: hidden;
+	background: url('../html/政务公开/bg.jpg') no-repeat;
+}
+.top
+{
+	height: 415px;
+	width: 100%;
+	position: relative;
+}
+.read{
+	font-size: 16px;
+	float: right;
+	margin-top: 30px;
+	padding-right: 10px;
+}
+.read a{
+	text-decoration: none;
+	color: white;
+}
+.logo{
+	display: block;
+	background: url('../html/政务公开/logo1.png') 10px center no-repeat;
+	background-size: 45px;
+	/* margin-top: 30px; */
+	height: 96px;
+	font-size: 28px;
+	line-height: 96px;
+	padding-left: 60px;
+}
+.logo a{
+	text-decoration: none;
+	color: white;
+}
+.topTitle
+{
+	display: block;
+	box-sizing: border-box;
+	height: 100%;
+	text-align: left;
+	letter-spacing: -3em;
+	line-height: 1.1;
+	text-decoration: none;
+	margin-left: 15em;
+	margin-top: 40px;
+}
+.content
+{
+	/* height: 6827px;
+	width: 100%;
+	padding: 36px;
+	margin: 0px 558px; */
+	background: #f2f2f2;
+	color: #333333;
+	width: 1200px;
+	margin: 0 auto;
+	padding: 36px;
+	font-size: 12px;
+	overflow: hidden;
+}
+.gong{
+	color: #FFFFFF;
+	margin-top: 80px;
+	text-align: center;
+	font-size: 80px;
+}
+.search
+{
+	display: block;
+	z-index: 9;
+	font-size: 0;
+	text-align: center;
+	margin: 47px 0px 83px 0px;
+}
+form{
+	position: relative;
+}
+.searchBtn img
+{
+	position: absolute;
+	background: white;
+	right: 0px;
+}
+.search input{
+	width: 510px;
+	height: 40px;
+	line-height: 26px;
+	font-size: 16px;
+	padding: 10px;
+	border-radius: 9px;
+	margin-left: -2%;
+	border: 2px solid #2c66a4;
+}
+.searchBtn1{
+	position: absolute;
+	top: 8px;
+	left: 800px;
+	
+}
+.topicContent
+{
+	width: 100%;
+	border: 1px solid #e7e7e7;
+}
+.leftTopic
+{
+	box-sizing: border-box;
+	/* width: 100%; */
+	float: left;
+}
+.firstBorder,.secondBorder,.thirdBorder,.forthBorder,.fifthBorder,.sixthBorder
+{
+	color: white;
+	font-size: 24px;
+	line-height: 28px;
+	padding: 4px 0px 4px 75px;
+	width: 170px;
+	height: 66px;
+	background-color: #2C66A8;
+	margin-top: 10px;
+}
+a{
+	text-decoration: none;
+}
+ul{
+	position: relative;
+}
+.firstBorder
+{
+	background: url('../html/政务公开/指南针白.png') no-repeat;
+	background-color: #2C66A8;
+	background-size: 40px;
+}
+.secondBorder
+{
+	background: url('../html/政务公开/书籍2.png') no-repeat;
+	background-size: 40px;
+	background-color: white;
+	color: #2C66A8;
+}
+.secondBorder:hover
+{
+	background: url('../html/政务公开/书籍2%20白.png') no-repeat;
+	background-color: #2C66A8;
+	background-size: 40px;
+	color: white;
+}
+.thirdBorder
+{
+	background: url('../html/政务公开/文件%20白.png') no-repeat;
+	background-color: #2C66A8;
+	background-size: 40px;
+	color: white;
+}
+.forthBorder
+{
+	background: url('../html/政务公开/文档中心.png') no-repeat;
+	background-color: white;
+	background-size: 40px;
+	color: #2C66A8;
+}
+.forthBorder:hover
+{
+	background: url('../html/政务公开/文档中心%20白.png') no-repeat;
+	background-color: #2C66A8;
+	background-size: 40px;
+	color: white;
+}
+.fifthBorder
+{
+	background: url('../html/政务公开/文档中心.png') no-repeat;
+	background-color: white;
+	background-size: 40px;
+	color: #2C66A8;
+}
+.fifthBorder:hover
+{
+	background: url('../html/政务公开/文档中心%20白.png') no-repeat;
+	background-color: #2C66A8;
+	background-size: 40px;
+	color: white;
+}
+.sixthBorder
+{
+	background: url('../html/政务公开/互联网营销-20.png') no-repeat;
+	background-color: white;
+	background-size: 40px;
+	color: #2C66A8;
+}
+.clear
+{
+	clear: both;
+}
+.sixthBorder:hover
+{
+	background: url('../html/政务公开/互联网营销-20%20白.png') no-repeat;
+	background-color: #2C66A8;
+	background-size: 40px;
+	color: white;
+}
+.change{
+	background: url('../html/政务公开/减号.png') no-repeat;
+	background-size: 20px;
+}
+.change:hover
+{
+	background: url('../html/政务公开/加号.png') no-repeat;
+	background-size: 20px;
+}
+.summary
+{
+	display: block;
+	width: 190px;
+	height: 416px;
+	font-size: 16px;
+	border: 1px solid #FFFFFF;
+	background-color: white;
+	line-height: 32px;
+	padding:4px 0px 4px 50px;
+	color: #333333;
+}
+.summary a{
+	color: #333333;
+}
+.summary a:hover
+{
+	color: #2C66A8;
+}
+h2{
+	color: #2C66A8;
+	text-align: center;
+	font-size: 32px;
+	padding: 15px 0;
+	font-weight: bold;
+	line-height: 50px;
+}
+.rightTopic
+{
+	width: 900px;
+	height: 4800px;
+	background-color: white;
+	float: left;
+	margin-left: 30px;
+	margin-top: 10px;
+}
+.seconTitle{
+	text-align: center;
+	font-size: 29px;
+	font-family: "黑体";
+}
+.mostFont
+{
+	font-size: 21px;
+	letter-spacing: 0;
+	font-family: "楷体";
+	line-height: 32px;
+}
+.mostFont1{
+	padding:24px 45px 0px 45px;
+}
+.mostFont2
+{
+	padding: 0 45px;
+}
+/* .foot{
+	display: block;
+	width: 1846px;
+	border: 8px solid #1856ac;
+	border-width: 8px 0px 0px;
+	height: 160px;
+	font-size: 12px;
+	background-color: white;
+	margin: 0 auto;
+	position: relative;
+}
+.rightPicture
+{
+	background: url(../images/找错.png);
+	width: 110px;
+	height: 55px;
+}
+.leftPicture
+{
+	width: 49px;
+	height: 63px;
+	background: url(../images/机关.png);
+} */
+		.BottomBack{
+			background-color: #FFFFFF;
+		}
+		.BottomBackz{
+			height: 250px;
+			position: relative;
+		}
+		.one{
+			font-size: 16px;
+			color: #43679a;
+			margin: 0px 4px;
+		}
+		.one a{
+			color: #43679A;
+			font-size: 16px;
+		}
+		/* .sc{
+			border-left: solid #FFFFFF 2px;
+			border-right: solid #FFFFFF 2px;
+			padding: 0px 10px;
+			margin: 0px 10px;
+		} */
+		.two{
+			font-size: 14px;
+			color: #333333;
+			margin-right: 3px;
+		}
+		.BottomBack2{
+			text-align: center;
+			padding-top: 30px;
+			line-height: 40px;
+		}
+		.BottomBack3{
+			margin-top: 60px;
+		}
+		.JiGuang{
+			width: 49px;
+			height: 63px;
+			position: absolute;
+			top: 100px;
+			left: 300px;
+		}
+		.three{
+			font-size: 16px;
+			color: #8eacd6;
+			margin-left: 30px;
+			/* line-height: 1.5em; */
+		}
+		.zhengfu{
+			position: absolute;
+			top: 100px;
+			right: 250px;
+		}
+		.gongan{
+			position: absolute;
+			top:190px;
+			left: 1030px;
+		}
+		.blue{
+			background-color: #2C66A4;
+			height: 8px;
+		}

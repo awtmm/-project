@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title> 
+		<link rel="stylesheet" href="css/九江.css" />
+		<style>
+			*{
+				margin: 0;
+				padding: 0;
+			}
+			.background{
+				background: url('./九江/banner.png');
+				height: 600px;
+			}
+			.overall{
+				width: 1200px;
+				margin: 0 auto;
+			}
+			.chearfax{
+				color: #ffffff;
+				font-size: 14px;
+				overflow: hidden;
+				padding-top: 20px;
+			}
+			.jj{
+				font-size: 14px;
+				color: #ffffff;
+				border-left: #a3c3e3 solid 2px;
+				padding-left: 20px;
+				margin:20px 20px ;
+			}
+			.qhqy{
+				width: 75px;
+				font-size: 14px;
+				color: #ffffff;
+				background-color: #5aa2db;
+				padding: 6px ;
+				margin-top: 15px;
+				margin-right: 330px;
+			}
+			.qu{
+				margin-right: 5px;
+			}
+			.rmzf{
+				border-left: #a3c3e3 solid 2px;
+				border-right: #a3c3e3 solid 2px;
+				padding: 0px 10px;
+				margin: 0px 10px;
+			}
+			.left{
+				float: left;
+			}
+			.pt{
+				height: 18px;
+				margin-top: 20px;
+			}
+			.sy{
+				height: 40px;
+				line-height: 40px;
+				overflow: hidden;
+				margin-top: 25px;
+			}
+			.gr a{
+				font-size: 19px;
+				color: #ffffff;
+				float: left;
+				margin-right: 75px;
+				text-decoration: none;
+				
+			}
+			.sy a:hover{
+				color: #ffffff;
+				font-weight: bold;
+				line-height: 20px;
+			}
+			.hyld{
+				font-size: 40px;
+				color: #ffffff;
+				width: 550px;
+				height: 53px;
+				line-height: 53px;
+				margin: 102px 0px 25px;
+				
+			}
+			.chear{
+				width: 550px;
+				overflow: hidden;
+			}
+			.bl{
+				width: 410px;
+				height: 60px;
+				font-size: 20px;
+				color: #999;
+				border: none;
+				padding-left: 20px;
+				float: left;
+			}
+			.sshou{
+				width: 120px;
+				height: 60px;
+				color: #ffffff;
+				font-size: 20px;
+				background-color:#f13939;
+				border: none;
+				text-align: center;
+				float: left;
+			}
+			.gjj{
+				width: 550px;
+				font-size: 20px;
+				color: #ffffff;
+				margin-top: 28px;
+			}
+			.sx{
+				width: 550px;
+				float: left;
+			}
+			.chearfax1{
+				overflow: hidden;
+			}
+			.zh{
+				width: 320px;
+				height: 270px;
+				float: right;
+				background-color: rgba(255, 255, 255, 0.85);
+				border-radius: 6px;
+				padding: 22px 20px;
+				margin-top: 66px;
+				line-height: 38px;
+				position: relative;
+			}
+			.dl a{
+				color: #2073f3;
+			}
+			.tj{
+				width: 224px;
+				height: 30px;
+				line-height: 30px;
+				padding-left8px: ;
+				color: #e8710b;
+			}
+			.rm{
+				color: #333333;
+				font-size: 20px;
+				font-weight: bold;
+				margin-right: 180px;
+			}
+			.hyp a{
+				color: #2073f3;
+			}
+			.bz{
+				margin-left: 12px;
+				color: #333333;
+				font-size: 16px;
+			}
+			.g{
+				position: absolute;
+				right: 320px;
+				top: 287px;
+			}
+			.sdq{
+				position: absolute;
+				right:590px ;
+				top: 320px;
+			}
+			.bzk{
+				position: absolute;
+				right: 590px;
+				top: 358px;
+			}
+			.qz{
+				position: absolute;
+				right: 590px;
+				top:395px ;
+			}
+			.hf{
+				position: absolute;
+				right: 590px;
+				top: 435px;
+			}
+			.cx{
+				position: absolute;
+				right: 590px;
+				top: 472px;
+			}
+			.gft{
+				position: fixed;
+				right: 0px;
+				top:170px;
+			}
+			.bjtj{
+				width: 80px;
+				height: 80px;
+				background-color: #fff;
+				text-align: center;
+			}
+			.bjtj a{
+				color: #666666;
+				font-size: 12px;
+				text-decoration: none;
+			}
+			.bjtj img{
+				margin-top: 12px;
+			}
+			.gft .bjtj:hover{
+				background-color: royalblue;
+				color: #fff;
+			}
+			.bjtj a:hover{
+				color: #fff;
+			}
+			.content{
+				width: 740px;
+				height: 268px;
+				overflow: hidden;
+				position: relative;
+				float: left;
+			}
+			.content ul{
+				width: 3700px;
+				height: 268px;
+			}
+			.content img{
+				float: left;
+			}
+			.content li{
+				list-style: none;
+			}
+			.zhuo, .you{
+				width: 40px;
+				height: 40px;
+				background-color:#fff;
+				border: #fff 1px solid;
+				border-radius: 50%;
+				text-align: center;
+				line-height: 40px;
+				font-size: 20px;
+				font-weight: bold;
+				position: absolute;
+				display: none;
+			}
+			.zhuo{
+				top:50%;
+				margin-left: 15px;
+			}
+			.you{
+				right: 0;
+				top: 50%;
+				margin-right: 15px;
+			}
+			.content:hover .zhuo,
+			.content:hover .you{
+				display: block;
+			}
+			.ct{
+				position: absolute;
+				left: 0;
+				bottom: 0;
+				width: 740px;
+				overflow: hidden;
+				
+			}
+			.ct ul{
+				width: 690px;
+				height: 20px;
+				padding-right: 50px;
+			}
+			.ct li{
+				width: 24px;
+				height: 4px;
+				background-color: #d8d8d8;
+				float:right;
+				margin: 0px 4px;
+				margin-top: 5px;
+			}
+			.lbt{
+				margin-top: 50px;
+				overflow: hidden;
+			}
+			.tsfw{
+				width: 430px;
+				height: 268px;
+				float: left;
+				padding-left:30px;
+				position: relative;
+			}
+			.ckgd{
+				width: 430px;
+				height: 52px;
+				line-height: 52px;
+				border-bottom: solid 2px #f8f8f8;
+			}
+			.bd{
+				color: black;
+				font-size: 30px;
+				font-weight: bold;
+			}
+			.ckgd a{
+				color: #999999;
+				font-size: 16px;
+				margin-left: 180px;
+				text-decoration: none;
+			}
+			.qyzz{
+				width: 430px;
+				height: 54px;
+				line-height: 54px;
+				color: #2b2f32;
+				font-size: 16px;
+				border-bottom: solid 2px #f8f8f8;
+			}
+			.one{
+				position: absolute;
+				right: 170px;
+				top: 720px;
+			}
+			.two{
+				position: absolute;
+				right: 170px;
+				top: 775px;
+			}
+			.three{
+				position: absolute;
+				right: 170px;
+				top:830px;
+			}
+			.four{
+				position: absolute;
+				right: 170px;
+				top:885px;
+			}
+			.background1{
+				background-color: #fafafa;
+				padding-top: 50px;
+				height:470px ;
+			}
+			.zq{
+				color: #2b2f32;
+				font-size: 32px;
+				margin-right: 30px;
+				font-weight: bold;
+			}
+			.sm{
+				color: #999999;
+				font-size: 28px;
+			}
+			.rx{
+				overflow: hidden;
+				margin-top: 30px;
+				position: relative;
+			}
+			.jy{
+				float: left;
+			}
+			.margin{
+				margin-left: 20px;
+			}
+			.hy{
+				font-size: 20px;
+				font-weight: bold;
+				color: #ffffff;
+			}
+			.one1{
+				position: absolute;
+				margin-top:-60px;
+				left: 250px;
+			}
+			.two1{
+				position: absolute;
+				margin-top:-60px;
+				left: 400px;
+			}
+			.three1{
+				position: absolute;
+				margin-top:-60px;
+				left:560px;
+			}
+			.four1{
+				position: absolute;
+				margin-top:-60px;
+				left:700px ;
+			}
+			.five1{
+				position: absolute;
+				margin-top:-60px;
+				right: 745px;
+			}
+			.six1{
+				position: absolute;
+				margin-top:-60px;
+				right:570px ;
+			}
+			.seven1{
+				position: absolute;
+				margin-top:-60px;
+				right:430px;
+			}
+			.eight1{
+				position: absolute;
+				margin-top:-60px;
+				right:270px;
+			}
+			.overall1{
+				padding-top: 50px;
+				height: 285px;
+			}
+			.tb{
+				font-size: 32px;
+				color: #333333;
+				font-weight: bold;
+				margin-bottom: 30px;
+			}
+			.chearfax2{
+				overflow: hidden;
+			}
+			.left1{
+				float: left;
+			}
+			.bj{
+				margin-left: 10px;
+			}
+			.qg{
+				width: 232px;
+				height: 52px;
+				line-height: 52px;
+				text-align: center;
+				background-color: #fafafa;
+				color: #2b2f23;
+				font-size: 20px;
+			}
+			.background2{
+				background-color: #fafafa;
+				height: 680px;
+				padding-top: 30px;
+			}
+			.dt{
+				font-size: 32px;
+				color: #2b2f32;
+				font-weight: bold;
+				margin-bottom: 24px;
+			}
+			.zw{
+				width: 552px;
+				height: 180px;
+				padding: 20px 24px;
+				background-color: #ffffff;
+				float: left;
+				position: relative;
+			}
+			.zx{
+				font-size: 20px;
+				color: #333333;
+				margin-bottom: 16px;
+			}
+			.sz{
+				width: 149px;
+				height: 32px;
+				background-color: #e9f2ff;
+				color: #1677ff;
+				line-height: 32px;
+				text-align: center;
+				border-radius: 4px;
+				margin-bottom: 16px;
+			}
+			.ty{
+				color: #999999;
+				font-size: 16px;
+				margin-left: 30px;
+				margin-bottom: 6px;
+			}
+			.ck{
+				color: #999999;
+				font-size: 16px;
+				text-align: center;
+			}
+			.chearfax3{
+				overflow: hidden;
+			}
+			.left2{
+				float: left;
+			}
+			.dd{
+				position: absolute;
+				right:700px ;
+				margin-top: 112px;
+			}
+			.sj{
+				position: absolute;
+				right:700px ;
+				margin-top: 140px;
+			}
+			.background3{
+				background-color: #ffffff;
+				height: 260px;
+				margin-top:25px;
+				padding: 24px 20px;
+			}
+			.fw{
+				height: 60px;
+				line-height: 60px;
+				font-size: 26px;
+				font-weight: bold;
+				color: #333333;
+				text-align: center;
+			}
+			.lh{
+				width: 348px;
+				height: 48px;
+				line-height: 48px;
+				text-align: center;
+				font-size: 16px;
+				color:#333333;
+				background-color: #fafafa;
+				float: left;
+				margin: 10px 19px;
+			}
+			.chearfax4{
+				overflow: hidden;
+			}
+			.zc{
+				font-size: 32px;
+				color: #2b2f32;
+				font-weight: bold;
+				margin-right: 10px;
+				float: left;
+			}
+			.hm{
+				background: url("九江/bdzc.png") no-repeat;
+				padding: 10px;
+				margin-left: 16px;
+				font-size: 16px;
+				color: #2078f3;
+				font-weight: bold;
+				float: left;
+			}
+			.hq{
+				margin-top: 50px;
+				overflow: hidden;
+			}
+			.ms{
+				overflow: hidden;
+				margin-top: 35px;
+				margin-bottom: 25px;
+			}
+			.jx{
+				width: 185px;
+				height: 48px;
+				background-color: #2073f3;
+				color: #fff;
+				line-height:48px ;
+				text-align: center;
+				font-size: 20px;
+				font-weight: bold;
+				margin-right: 10px;
+				float: left;
+			}
+			.dx{
+				width: 185px;
+				height: 48px;
+				background-color:#fafafa;
+				color:#333333;
+				line-height:48px ;
+				text-align: center;
+				font-size: 20px;
+				font-weight: bold;
+				margin-right: 10px;
+				float: left;
+			}
+			.cn{
+				margin-right: 555px;
+			}
+			.gd{
+				height: 48px;
+				line-height: 48px;
+				font-size: 16px;
+				color: #999999;
+			}
+			.cxpt{
+				width: 1183px;
+				height: 66px;
+				border: solid #f1f2f3 1px;
+				padding: 30px 0px 30px 16px;
+				margin-bottom: 16px;
+				position: relative;
+			}
+			.jb{
+				color: #333333;
+				font-size: 20px;
+				font-weight: bold;
+				margin-bottom: 16px;
+			}
+			.ggwyh{
+				color: #999999;
+				font-size: 16px;
+			}
+			.dq{
+				margin-right: 60px;
+			}
+			.size{
+				height: 600px;
+			}
+			.lj{
+				width: 120px;
+				height: 44px;
+				background-color: #2078f3;
+				color: #ffffff;
+				font-size: 16px;
+				font-weight: bold;
+				line-height: 44px;
+				text-align: center;
+				position: absolute;
+				right: 180px;
+				margin-top: -102px;
+			}
+			.background4{
+				background-color: #fafafa;
+				height: 543px;
+				padding-top: 50px;
+			}
+			.grfw{
+				color: #2078f3;
+				font-size: 32px;
+				font-weight: bold;
+				margin-right: 30px;
+			}
+			.frfw{
+				color:#999999;
+				font-size: 32px;
+				font-weight: bold;
+				margin-right: 835px;
+			}
+			.background5{
+				width: 384px;
+				height: 175px;
+				background-color: #fff;
+				border-radius: 15px;
+				border: solid 1px #f4f4f4;
+				padding-top: 24px;
+				overflow: hidden;
+				float: left;
+				margin-bottom: 20px;
+			}
+			.sfgz{
+				width: 143px;
+				height: 103px;
+				border-right: 1px solid #f4f4f4;
+				text-align: center;
+				color: #333333;
+				font-size: 18px;
+				padding-top: 50px;
+				float: left;
+				line-height: 30px;
+			}
+			.gzy{
+				width: 213px;
+				height: 176px;
+				font-size: 14px;
+				color: #333333;
+				line-height:40px ;
+				float: left;
+				padding-left: 20px;
+			}
+			.jd{
+				width: 213px;
+				white-space: nowrap;
+				overflow: hidden;
+				text-overflow: ellipsis;
+			}
+			.chearfax5{
+				overflow: hidden;
+				margin-top: 20px;
+			}
+			.aq{
+				margin-left: 22px;
+				margin-right: 22px;
+			}
+			.ggfw{
+				color: #2b2f32;
+				font-size: 32px;
+				font-weight: bold;
+				margin-top: 50px;
+				margin-bottom: 30px;
+			}
+			.csdj{
+				width: 288px;
+				height: 102px;
+				background-color:#fafafa ;
+				text-align: center;
+				color: #333333;
+				font-size: 20px;
+				font-weight: bold;
+				line-height: 30px;
+				padding-top: 30px;
+				float: left;
+			}
+			.chearfax6{
+				overflow: hidden;
+			}
+			.cydb{
+				margin: 0px 12px;
+			}
+			.kdfax{
+				height: 257px;
+			}
+			.background6{
+				height: 265px;
+				background: url("九江/hcpbg.png");
+				padding-top: 50px;
+			}
+			.hcp{
+				color: #ffffff;
+				font-size: 30px;
+				font-weight: bold;
+				margin-bottom: 20px;
+			}
+			.bjzs{
+				width: 232px;
+				height: 140px;
+				background-color: #ffffffcc;
+				line-height: 45px;
+				float: left;
+			}
+			.sz1{
+				font-size: 32px;
+				color: #333333;
+				text-align: center;
+				font-weight: bold;
+				padding-top: 28px;
+			}
+			.zs{
+				font-size: 20px;
+				color: #333333;
+				font-weight: bold;
+				margin-left: 70px;
+			}
+			.zs1{
+				font-size: 20px;
+				color: #333333;
+				font-weight: bold;
+				margin-left: 90px;
+			}
+			.bjz{
+				position: relative;
+			}
+			.zb{
+				position: absolute;
+				left: 190px;
+				margin-top: -38px;
+			}
+			.jl{
+				margin-left: 10px;
+			}
+			.chearfax7{
+				overflow: hidden;
+			}
+			.my{
+				left: 450px;
+			}
+			.cps{
+				left: 672px;
+			}
+			.zg{
+				left: 915px;
+			}
+			.cp{
+				left:1155px;
+			}
+			.background7{
+				width: 100%;
+				height: 60px;
+				background-color: #4e5358;
+				border-bottom: 1px #6b6f72 solid;
+				line-height:60px ;
+				color: #ffffff;
+				font-size: 15px;
+			}
+			.xy{
+				margin-right: 94px;
+			}
+			.FatherBank3{	background-color: #565a5d;}.bottomz3{	height: 199px;	overflow: hidden;}.bottom3{	margin-top: 40px;	float: left;	position: relative;}.bottom4{	margin-top: 40px;	float: left;	margin-left: 60px;}.bottom5{	margin-top: 40px;	float: left;	margin-left: 70px;}.bottom6{	margin-top: 40px;	float: left;	margin-left: 60px;}.bottom7{	margin-top: 40px;	margin-left: 20px;	float: left;}.left3{	color: #9b9e9f;	font-size: 15px;	line-height: 32px;}.left4{	color: #9b9e9f;	font-size: 15px;	line-height: 32px;	margin-left: 30px;}.float1{	float: left;	margin-right: 20px;	margin-left: 40px;}.float2{	float: left;}.floatz1{	overflow: hidden;}.floatz2 li{	font-size: 15px;	list-style-type: none;	float: left;	color:#9b9e9f ;	margin-left: 10px;	margin-top: 30px;}.left5{	border-left: #9b9e9f solid;	border-right: #9b9e9f solid;	padding-right: 10px;	padding-left: 10px;}.left6{	border-right: #9b9e9f solid;	padding-right: 10px;}.left7{	font-size: 15px;	color:#9b9e9f ;	margin-top: 10px;}.tu{	position: absolute;	top: 70px;}
+{
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.carousel {
+	margin-top: 30px;
+    position: relative;
+    width: 80%;
+    max-width: 740px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-images img {
+    width: 100%;
+    display: none;
+}
+
+.carousel-images img.active {
+    display: block;
+}
+
+button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+button.prev {
+    left: 10px;
+}
+
+button.next {
+    right: 10px;
+}
+
+button:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+</style> 
+	</head>
+	<body>
+		<div class="background">
+			<div class="overall">
+				<div >
+					<div class="chearfax">
+						<p class="left"><img src="./九江/2009221128111821658.png" width="282px" height="60px"/></p>
+						<p class="jj left">九江市</p>
+						<p class="qhqy left">
+							<span class="qu">切换区域</span>
+							<span><img src="./九江/2009221128112781065.png" width="8px"/></span>
+						</p>
+						<div class="pt">
+							<p class="left">国家政务服务平台</p>
+							<p class="rmzf left">江西省人民政府门户网站</p>
+							<p class="left">无障碍浏览</p>
+						</div>
+					</div>
+					<div class="sy">
+						<p class="gr"><a href="主页.html">首页</a></p>
+						<p class="gr"><a href="#">个人服务</a></p>
+						<p class="gr"><a href="#">法人服务</a></p>
+						<p class="gr"><a href="#">部门服务</a></p>
+						<p class="gr"><a href="#">中介超市</a></p>
+						<p class="gr"><a href="#">好差评</a></p>
+						<p class="gr"><a href="#">阳光政务</a></p>
+					</div>
+				</div>
+			</div>
+			<div>
+				<hr  color="#ffffff" size="1"/>
+			</div>
+			<div class="overall">
+				<div class="chearfax1">
+					<div class="sx">
+						<div class="hyld">欢迎来到九江市</div>
+						<form class="chear">
+							<input type="text"  value="请输入您要办理的事项或服务" class="bl"/>
+							<input type="submit"  value="搜索" class="sshou"/>
+						</form>
+						<div class="gjj">最近搜索：  公积金    失业保险    就业保险    资质认定</div>
+					</div>
+					<div>
+						<div class="zh">
+							<p>
+								<span class="dl"><a href="#">登陆账号</a></span>
+								<span class="tj">查看你的个性化专属推荐服务～</span>
+							</p>
+							<p>
+								<span class="rm">热门服务</span>
+								<span class="hyp"><a href="#">换一批</a></span>
+							</p>
+							<p class="bz">水电气网联合报装</p>
+							<p class="bz">社会保障卡申领</p>
+							<p class="bz">求职登记</p>
+							<p class="bz">普通护照核发</p>
+							<p class="bz">房产信息查询</p>
+						</div>
+						<div >
+							<p class="g"><img src="./九江/rmbg.png" alt="" /></p>
+							<p class="sdq"><img src="./九江/lilist.png" alt="" /></p>
+							<p class="bzk"><img src="./九江/lilist.png" alt="" /></p>
+							<p class="qz"><img src="./九江/lilist.png" alt="" /></p>
+							<p class="hf"><img src="./九江/lilist.png" alt="" /></p>
+							<p class="cx"><img src="./九江/lilist.png" alt="" /></p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="gft">
+			<div class="bjtj">
+				<p><a href="#"><img src="./九江/2103080912508282849.png" alt="" /></a></p>
+				<p><a href="#">赣服通app</a></p>
+			</div>
+			<div class="bjtj">
+				<p><a href="#"><img src="./九江/2103080912512647065.png" alt="" /></a></p>
+				<p><a href="#">办件统计</a></p>
+			</div>
+			<div class="bjtj">
+				<p><a href="#"><img src="./九江/2103080913157947990.png" alt="" /></a></p>
+				<p><a href="#">智能问答</a></p>
+			</div>
+			<div class="bjtj">
+				<p><a href="#"><img src="./九江/2103080912514243578.png" alt="" /></a></p>
+				<p><a href="#">我要纠错</a></p>
+			</div>
+			<div class="bjtj">
+				<p><a href="#"><img src="./九江/2103080913156837512.png" alt="" /></a></p>
+				<p><a href="#">我要投诉</a></p>
+			</div>
+			<div class="bjtj">
+				<p><a href="#"><img src="./九江/2103080912513585417.png" alt="" /></a></p>
+				<p><a href="#">返回顶部</a></p>
+			</div>
+		</div>
+		<div class="overall">
+			<div class="carousel">
+			    <div class="carousel-images">
+			        <img src="./九江/403c84f3718e418aaddb11091fe8be16.png" alt="Image 1" class="active">
+			        <img src="./九江/s_a65519b4ea234d15b2bd93070ecfd8d6.png" alt="Image 2">
+			        <img src="./九江/698ab1f6efad48f6af1feeeec85841af.png" alt="Image 3">
+					<img src="./九江/698ab1f6efad48f6af1feeeec85841af.png" alt="" />
+					<img src="./九江/f384e6140c33481ba743b44c60c21e05.png" alt="">
+			    </div>
+			    <button class="prev" onclick="prevImage()">❮</button>
+			    <button class="next" onclick="nextImage()">❯</button>
+			</div>
+			
+			<script src="../js/3.js"></script>
+		</div>
+		<div class="background1">
+			<div class="overall">
+				<div>
+					<span class="zq">个人生命周期</span>
+					<span class="sm">法人生命周期</span>
+				</div>
+				<div class="rx">
+					<p class="jy"><img src="./九江/grfr_bg1.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg2.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg3.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg4.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg5.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg6.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg7.png" alt="" /></p>
+					<p class="jy margin"><img src="./九江/grfr_bg8.png" alt="" /></p>
+				</div>
+				<div class="hy">
+					<p class="one1">出生</p>
+					<p class="two1">入学</p>
+					<p class="three1">就业</p>
+					<p class="four1">住房</p>
+					<p class="five1 ">婚育</p>
+					<p class="six1">就医</p>
+					<p class="seven1">退休</p>
+					<p class="eight1">身故</p>
+				</div>
+			</div>
+		</div>
+		<div class="overall">
+			<div class="overall1">
+				<div class="tb">区域通办</div>
+				<div class="chearfax2">
+					<div class="left1">
+						<p><img src="./九江/f4e7244df3254744ae647271a179b2c9.png" alt="" /></p>
+						<p class="qg">全国通办服务专区</p>
+					</div>
+					<div class="left1 bj">
+						<p><img src="./九江/43944e5f5a59437482a2f38575894848.png" alt="" /></p>
+						<p class="qg">全省通办服务专区</p>
+					</div>
+					<div class="left1 bj">
+						<p><img src="./九江/95f17d9759114e7e8e142be2806504e7.png" alt="" /></p>
+						<p class="qg">全市通办服务专区</p>
+					</div>
+					<div class="left1 bj">
+						<p><img src="./九江/d2c5eb1137f84f948db52c22d1fc2354.png" alt="" /></p>
+						<p class="qg">跨江协作服务专区</p>
+					</div>
+					<div class="left1 bj">
+						<p><img src="./九江/1b7744c3b32e454ea0c148daafe47c5a.png" alt="" /></p>
+						<p class="qg">湘赣边区域合作服务专区</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="background2">
+			<div class="overall">
+				<div class="dt">就近办大厅</div>
+				<div class="chearfax3">
+					<div class="left2"><img src="./九江/屏幕截图 2024-06-14 114509.png" width="600px" height="220px"/></div>
+					<div class="zw">
+						<p class="zx">九江市政务服务中心</p>
+						<p class="sz">0792-8211233</p>
+						<p class="ty">地址：九江市八里湖体育路66号</p>
+						<p class="ty">工作时间：上午 9：00-12：00；下午 13：30-17：00</p>
+						<p class="ck">节假日窗口开展错时预约服务</p>
+					</div>
+					<div>
+						<p class="dd"><img src="./九江/2303081553513552811.png" alt="" /></p>
+						<p class="sj"><img src="./九江/2303081553515266180.png" alt="" /></p>
+					</div>
+				</div>
+				<div class="background3">
+					<p class="fw">热门服务</p>
+					<div class="chearfax4">
+						<p class="lh">水电气网联合报装</p>
+						<p class="lh">社会保障卡申领</p>
+						<p class="lh">求职登记</p>
+						<p class="lh">普通护照核发</p>
+						<p class="lh">房产信息查询</p>
+						<p class="lh">往来港澳通行证签发</p>
+						<p class="lh">外国人居留许可</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="size">
+			<div class="overall">
+				<div class="hq">
+					<p class="zc">本地政策</p>
+					<p class="hm">惠企利民政策都在这～</p>
+				</div>
+				<div class="ms">
+					<p class="jx">免申即享</p>
+					<p class="dx">免申即享</p>
+					<p class="dx cn">承诺兑现</p>
+					<p class="gd">查看更多</p>
+				</div>
+				<div class="cxpt">
+					<p class="jb">创新平台市级的奖补</p>
+					<p class="ggwyh">
+						<span class="dq">适用地区：九江市</span>
+						<span>发布单位：九江市发展和改革委员会</span>
+					</p>
+				</div>
+				<div class="lj">立即查看</div>
+				<div class="cxpt">
+					<p class="jb">人才成长激励奖补</p>
+					<p class="ggwyh">
+						<span class="dq">适用地区：九江市</span>
+						<span>发布单位：九江市科学技术局</span>
+					</p>
+				</div>
+				<div class="lj">立即查看</div>
+				<div class="cxpt">
+					<p class="jb">对新获批的市级及以上重要人才平台资金奖补</p>
+					<p class="ggwyh">
+						<span class="dq">适用地区：九江市</span>
+						<span>发布单位：九江市科学技术局</span>
+					</p>
+				</div>
+				<div class="lj">立即查看</div>
+			</div>
+		</div>
+		<div class="background4">
+			<div class="overall">
+				<div>
+					<span class="grfw">个人服务</span>
+					<span class="frfw">法人服务</span>
+					<span class="gd">查看更多</span>
+				</div>
+				<div class="chearfax5">
+					<div class="background5">
+						<div class="sfgz">
+							<img src="./九江/2012311346229045784.png" alt="" />
+							<p>司法公证</p>
+						</div>
+						<div class="gzy">
+							<p>公证员年度考核</p>
+							<p>司法公证出具指纹证明	</p>
+							<p>公证员执业审核转报</p>
+							<p class="jd">司法鉴定人私自接受司法鉴定委托的</p>
+						</div>
+					</div>
+					<div class="background5 aq">
+						<div class="sfgz">
+							<img src="./九江/dadc3d53094a4bcb81a8071925d5c36b.png" alt="" />
+							<p>公共安全</p>
+						</div>
+						<div class="gzy">
+							<p>	动物疫情认定</p>
+							<p>气象灾害调查、评估、鉴定</p>
+							<p>地质灾害治理备案</p>
+							<p class="jd">公众聚集场所投入使用、营业前消防安全检查</p>
+						</div>
+					</div>
+					<div class="background5">
+						<div class="sfgz">
+							<img src="./九江/2012311352343415910.png" alt="" />
+							<p>规划建设</p>
+						</div>
+						<div class="gzy">
+							<p class="jd">	涉及国家安全事项的建设项目审批(适用"容缺审批+承诺制"办理模式)</p>
+							<p>变更房屋使用性质的批准</p>
+							<p>临时占用城市道路许可</p>
+							<p class="jd">挖掘城市道路许可(开三通)水、天然气</p>
+						</div>
+					</div>
+					<div class="background5">
+						<div class="sfgz">
+							<img src="./九江/2012291041185993260.png" alt="" />
+							<p>住房保障</p>
+						</div>
+						<div class="gzy">
+							<p>公共租赁住房出售资格审批</p>
+							<p class="jd">对公共租赁住房调换、腾退的管理</p>
+							<p>公共租赁住房的配租管理</p>
+							<p>易地建设防空地下室项目审批</p>
+						</div>
+					</div>
+					<div class="background5 aq">
+						<div class="sfgz">
+							<img src="./九江/2012291041187875666.png" alt="" />
+							<p>医疗卫生</p>
+						</div>
+						<div class="gzy">
+							<p>护士首次注册</p>
+							<p>护士延续注册	</p>
+							<p>护士注销注册</p>
+							<p>护士变更注册</p>
+						</div>
+					</div>
+					<div class="background5">
+						<div class="sfgz">
+							<img src="./九江/4259d0ebd9e5434b9a4ce0b1d3019dc6.png" alt="" />
+							<p>证件办理</p>
+						</div>
+						<div class="gzy">
+							<p>所有权注销登记</p>
+							<p>中华人民共和国普通护照审批</p>
+							<p>外国人签证</p>
+							<p>船舶最低安全配员证书核发</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="kdfax">
+			<div class="overall">
+				<div class="ggfw">公共服务</div>
+				<div class="chearfax6">
+					<div class="csdj">
+						<p><img src="./九江/2304251556376836463.png" alt="" /></p>
+						<p>出生登记</p>
+					</div>
+					<div class="csdj cydb">
+						<p><img src="./九江/2304280929244235430.png" alt="" /></p>
+						<p>创业担保贷款申请</p>
+					</div>
+					<div class="csdj cydb">
+						<p><img src="./九江/2304280929244468100.png" alt="" /></p>
+						<p>求职登记</p>
+					</div>
+					<div class="csdj">
+						<p><img src="./九江/2304251556377128731.png" alt="" /></p>
+						<p>信息查询</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="background6">
+			<div class="overall">
+				<div class="hcp">政务服务好差评</div>
+				<div class="chearfax7">
+					<div class="bjzs">
+						<div class="bjz">
+							<p class="sz1">29414758</p>
+							<p class="zs">办件总数(件)</p>
+						</div>
+						<div class="zb"><img src="./九江/2302241004293459586.png" alt="" /></div>
+					</div>
+					<div class="bjzs jl">
+						<div class="bjz">
+							<p class="sz1">99.99%</p>
+							<p class="zs1 bo">满意度</p>
+						</div>
+						<div class="zb my"><img src="./九江/2302241004292308182.png" alt="" /></div>
+					</div>
+					<div class="bjzs jl">
+						<div class="bjz">
+							<p class="sz1">60</p>
+							<p class="zs">收到差评数</p>
+						</div>
+						<div class="zb cps"><img src="./九江/2302241004292854439.png" alt="" /></div>
+					</div>
+					<div class="bjzs jl">
+						<div class="bjz">
+							<p class="sz1">0</p>
+							<p class="zs">待整改差评数</p>
+						</div>
+						<div class="zb zg"><img src="./九江/2302241004293051473.png" alt="" /></div>
+					</div>
+					<div class="bjzs jl">
+						<div class="bjz">
+							<p class="sz1">100%</p>
+							<p class="zs">差评整改率</p>
+						</div>
+						<div class="zb cp"><img src="./九江/2302241004293223724.png" alt="" /></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="background7">
+			<div class="overall">
+				<span class="xy">信用江西</span>
+				<span class="xy">江西省投资项目在线审批监管平台</span>
+				<span class="xy">江西省行政执法服务网</span>
+				<span class="xy">国家企业信用信息公示系统(江西)</span>
+				<span>江西省公共资源交易网</span>
+			</div>
+		</div>
+		<div class="FatherBank3">
+			<div class="overall">
+				<div class="bottomz3 center">
+					<div class="bottom3">
+						<div class="left3">江西省人民政府办公厅主办</div>
+						<div class="left3">赣ICP备15008784号</div>
+						<div class="left4">赣公网安备36010802000185号</div>
+						<div class="left3">政府网站标识码：3600000103</div>
+						<div class="tu"><img src="./九江/2009221547280455849.png" alt="" /></div>
+					</div>
+					<div class="bottom4">
+						<div class="left3">江西省信息中心承办</div>
+						<div class="left3">邮政编码：100000</div>
+						<div class="left3">咨询投诉热线：0791-88919620</div>
+						<div class="left3">工作时间：8:30-12:00,14:00-17:30</div>
+					</div>
+					<div class="bottom5">
+						<div class="floatz1">
+							<div class="float1"><img src="./九江/2009221547279736550.png" alt="" /></div>
+							<div class="float2"><img src="./九江/2009221547281598852.png" alt="" /></div>
+						</div>
+						<div class="floatz2">
+							<ul>
+								<li>网站介绍</li>
+								<li class="left5">网站导航</li>
+								<li class="left6">新手指南</li>
+								<li>联系我们</li>
+							</ul>
+						</div>
+					</div>
+					<div class="bottom6">
+						<div><img src="./九江/2011051034504033162.png" alt="" /></div>
+						<div class="left7">赣服通APP</div>
+					</div>
+					<div class="bottom7">
+						<div><img src="./九江/2009221547281231831.png" alt="" /></div>
+						<div class="left7">支付宝小程序</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

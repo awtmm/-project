@@ -1,0 +1,601 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+.centerCenter{
+	width: 1200px;
+	margin: 0 auto;
+}
+.logoBack{
+	width: 100%;
+	height: 681px;
+	background-image: url("../image/back.png");
+	margin-bottom: 40px;
+	/* position: relative; */
+	background-repeat: no-repeat;
+	background-color: #f8f8f8;
+}
+.head{
+	height: 148px;
+	padding: 20px;
+}
+.headTop{
+	overflow: hidden;
+}
+.logo{
+	display: block;
+	float: left;
+}
+.menuHead p{
+	color: #a3c3e3;
+	font-size: 14px;
+	margin-left: 20px;
+	margin-right: 20px;
+	float: left;
+	margin-top: 15px;
+}
+.menuHead span{
+	float: left;
+	color: #ffffff;
+	font-size: 14px;
+	margin-right: 10px;
+	margin-top: 15px;
+}
+.menuHead select{
+	color: #ffffff;
+	font-size: 14px;
+	background-color: #5aa2db;
+	border-radius: 5px;
+}
+.headRight {
+	text-align: right;
+}
+.headRight a{
+	text-decoration: none;
+	color: #ffffff;
+}
+.headRight span{
+	color: #ffffff;
+}
+.log{
+	width: 150px;
+	height: 80px;
+	float: right;
+	margin-top: 20px;
+}
+.log a{
+	display: block;
+	width: 50px;
+	height: 30px;
+	line-height: 30px;
+	text-align: center;
+	text-decoration: none;
+	color: #ffffff;
+	font-size: 14px;
+	float: left;
+	background-color: #5aa2db;
+	margin-left: 10px;
+}
+.headNav li{
+	list-style: none;
+	float: left;
+	margin-right: 50px;
+}
+.headNav ul{
+	margin-top: -20px;
+}
+.headNav a{
+	text-decoration: none;
+	color: #ffffff;
+	font-size: 19px;
+}
+.headNav a:hover{
+	font-weight: bold;
+	text-decoration: underline;
+}
+.head hr{
+	margin-top: 30px;
+	size: 0.3px;
+}
+.workLogo{
+	width:712px;
+	margin-top: 133px;
+	margin-left: 445px;
+}
+.searchBox input{
+	width: 612px;
+	height: 52px;
+	margin-left: 245px;
+	margin-top: 20px;
+	background-color: rgba(188, 188, 188, 0.6);
+	border: 0px;
+	font-size: 20px;
+	color: gainsboro;
+}
+.searchBox a{
+	display: block;
+	width: 100px;
+	height: 52px;
+	font-size: 20px;
+	line-height: 52px;
+	text-align: center;
+	text-decoration: none;
+	color: #ffffff;
+	background-color: #dcc07f;
+	float: right;
+	margin-top: 20px;
+	margin-right: 202px;
+}
+.recentSearches li{
+	list-style: none;
+	float: left;
+	margin-right: 20px;
+}
+.recentSearches ul{
+	margin-top: 20px;
+	margin-left: 245px;
+	overflow: hidden;
+}
+.recentSearches a{
+	text-decoration: none;
+	color: #ffffff;
+}
+.textBottonTrends{
+	width: 100%;
+	height: 70px;
+	font-size: 20px;
+	line-height: 70px;
+	background-color: #f8f8f8;
+	margin-top: 423px;
+	margin-left: 30px;
+}
+.textBottonTrends a{
+	font-size: 16px;
+	text-decoration: none;
+	color: #333333;
+}
+.textBottonTrends span{
+	color: darkgray;
+}
+/* 轮播图样式 */
+.bannerBackCenter{
+	position: relative;
+}
+.bannerTitle{
+	height: 55px;
+	margin-bottom: 30px;
+}
+.bannerTitle span{
+	font-size: 32px;
+	color: #333333;
+	font-weight: bold;
+}
+.bannerTitle a{
+	margin-left: 890px;
+	text-decoration: none;
+	color: #999999;
+	font-size: 18px;
+}
+.bannerBack img{
+	width: 380px;
+	height: 160px;
+}
+.bannerBack .image{
+	margin-left: 30px;
+	margin-right: 30px;
+}
+.bannerBack ul{
+	overflow: hidden;
+}
+.bannerBack li{
+	list-style: none;
+	float: left;
+}
+.rightBtn,.leftBtn{
+	position: absolute;
+	width: 40px;
+	height: 40px;
+	top: 40%;
+}
+.leftBtn{
+	left: -50px;
+}
+.rightBtn{
+	right: -55px;
+}
+.bannerText{
+	overflow: hidden;
+}
+.bannerText li{
+	list-style: none;
+	float: left;
+}
+.bannerText a{
+	display: block;
+	width: 380px;
+	height: 100px;
+	color: #333333;
+	font-size: 20px;
+	border: 1px solid #efefef;
+	text-decoration: none;
+	text-align: center;
+	padding-top: 20px;
+	margin-top: -5px;
+}
+.bannerText .bannerTextTow{
+	margin-left: 27px;
+	margin-right: 26.5px;
+}
+.bannerText span{
+	color: #999999;
+	font-size: 16px;
+	margin-top: 10px;
+}
+/* .bannerBottom ul{
+	list-style: square;
+}
+.bannerBottom li{
+	float: left;
+	margin-right: 10px;
+	/* width: 30px; */
+/* 	color: #c1c1c1;
+}
+.bannerBottom li::marker{
+	width: 30px;
+}
+.selectLi{
+	background-color: #dcc07f;
+} */ */
+/* 个人服务样式 */
+.serviceBack{
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+.serviceTitle{
+	margin-top: 50px;
+	margin-bottom: 30px;
+}
+.serviceTitle a{
+	display: block;
+	width: 128px;
+	height: 45px;
+	color: #2b2f32;
+	font-size: 32px;
+	text-decoration: none;
+	font-weight: bold;
+}
+.servicePicture{
+	overflow: hidden;
+}
+.servicePicture li{
+	list-style: none;
+	float: left;
+	margin-right: 20px;
+}
+.servicePicture .lastPicture{
+	margin-right: 0px;
+}
+.servicePictureText ul{
+	margin-top: -300px;
+}
+.servicePictureText li{
+	list-style: none;
+	float: left;
+	/* position: absolute; */
+	margin-right: 20px;
+	margin-bottom: 300px;
+}
+.servicePictureText a{
+	display: block;
+	text-decoration: none;
+	color: #dcc07f;
+	font-size: 20px;
+	width: 132px;
+	text-align: center;
+	font-weight: bold;
+}
+.servicePictureText .lastText{
+	margin-right: 0px;
+}
+.TongBanTitle{
+	margin-bottom: 30px;
+}
+.TongBanTitle a{
+	text-decoration: none;
+	color: #2b2f32;
+	font-size: 32px;
+	font-weight: bold;
+}
+.TongBanText li{
+	list-style: none;
+	width: 320px;
+	height: 138px;
+	float: left;
+	padding: 30px;
+	border: 1px solid gainsboro;
+	box-shadow:  0 0 10px 0 gainsboro;
+	margin-right: 18px;
+	margin-bottom: 15px;
+	
+}
+.TongBanText a{
+	width: 256px;
+	line-height: 30px;
+	display: block;
+	color: #666666;
+	font-size: 16px;
+	text-decoration: none;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.TongBanText span{
+	display: block;
+	color: #333333;
+	font-size: 20px;
+	margin-bottom: 9px;
+}
+.TongBanText .TongBanOne{
+	background: url("../image/社会保障.png") 290px 85px no-repeat;
+}
+.TongBanText .TongBanTow{
+	background: url("../image/医疗卫生.png") 290px 85px no-repeat;
+}
+.TongBanText .TongBanThree{
+	background: url("../image/住房保障.png") 290px 85px no-repeat;
+}
+.TongBanText .TongBanFour{
+	background: url("../image/教育科研.png") 290px 85px no-repeat;
+}
+.TongBanText .TongBanFive{
+	background: url("../image/设立变更.png") 290px 85px no-repeat;
+}
+.TongBanText .TongBanSix{
+	background: url("../image/公共安全.png") 290px 85px no-repeat;
+}
+/* 轮播图2样式 */
+.carouselCenter{
+	overflow: hidden;
+	position: relative;
+}
+.carouselBack{
+	margin-top: 50px;
+	
+}
+.carouselBack li{
+	width: 240px;
+	height: 100px;
+	list-style: none;
+	float: left;
+	padding: 0px 20px;
+	background-color: #F1F2F3;
+	margin-right: 20px;
+	margin-bottom: 20px;
+}
+.carouselBack a{
+	display: block;
+	width: 240px;
+	text-decoration: none;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin-top: 20px;
+	text-align: center;
+
+}
+.textColor1{
+	color: #333333;
+	font-size: 17px;
+	font-weight: bold;
+}
+.textColor2{
+	color: #666666;
+	font-size: 13px;
+}
+/* .leftBtn2{
+	position: absolute;
+	display: block;
+	width: 40px;
+	height: 40px;
+	left: -55px;
+	top: 50%;
+}
+.rightBtn2{
+	width: 40px;
+	height: 40px;
+	position: absolute;
+	right: -50px;
+	top: 50%;
+	
+} */
+.rightBtn2,.leftBtn2{
+	position: absolute;
+	width: 40px;
+	height: 40px;
+	top: 50%;
+}
+.leftBtn2{
+	left: -55px;
+}
+.rightBtn2{
+	right: -50px;
+}
+/* 服务评价样式 */
+.evaluateBack{
+	width: 100%;
+	height: 271px;
+	background-image: url("../image/back2.png");
+	padding-top: 59px;
+	padding-bottom: 59px;
+}
+.evaluateCenter{
+	width: 1120px;
+	height: 246px;
+	background-color: #9e8345;
+	border: 1px solid #ffffff;
+	color: #ffffff;
+	padding-top: 25px;
+	padding-left: 40px;
+	padding-right: 40px;
+}
+.evaluateTitle{
+	font-size: 22px;
+	height: 60px;
+}
+.evaluate{
+	position: relative;
+}
+.evaluate li{
+	list-style: none;
+	float: left;
+	width: 279px;
+	height: 100px;
+	padding-top: 10px;
+	text-align: center;
+}
+.evaluate p{
+	line-height: 67px;
+	font-size: 36px;
+	font-weight: bold;
+}
+.evaluate span{
+	line-height: 26px;
+	font-size: 20px;
+}
+.evaluate .oneLine::before{
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 280px;
+	width: 1px;
+	height: 110px;
+	background-color: #b99448;
+}
+.evaluate .towLine::before{
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 560px;
+	width: 1px;
+	height: 110px;
+	background-color: #b99448;
+}
+.evaluate .threeLine::before{
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 830px;
+	width: 1px;
+	height: 110px;
+	background-color: #b99448;
+}
+/* 底部logo样式 */
+.footBack{
+	width: 100%;
+	height: 60px;
+	background-color: #4e5358;
+}
+.footTitlr li{
+	height: 60px;
+	list-style: none;
+	float: left;
+	line-height: 60px;
+}
+.footOne{
+	width: 200px;
+}
+.footTow{
+	width: 240px;
+}
+.footThree{
+	width: 170px;
+	padding-left: 90px;
+}
+.footFour{
+	width: 170px;
+	padding-left: 90px;
+}
+.footFive{
+	width: 240px;
+	text-align: right;
+}
+.footTitlr a{
+	display: block
+	width: ;
+	height: ;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.footBottonBack{
+	height: 164px;
+	padding-top: 35px;
+	background-color: #565a5d;
+}
+.footBottonLeft{
+	width: 250px;
+}
+.footBottonLeft p{
+	width: 250px;
+	height: 32px;
+	font-size: 15px;
+	color: #9b9e9f;
+}
+.footBottonLeft a{
+	text-decoration: none;
+	color: #9b9e9f;
+}
+.footBottonMiddle{
+	width: 250px;
+	margin-left: 300px;
+	margin-top: -125px;
+}
+.footBottonMiddle p{
+	width: 250px;
+	height: 32px;
+	font-size: 15px;
+	color: #9b9e9f;
+}
+.footBottonRight{
+	width: 340px;
+	height: 151px;
+	margin-left: 630px;
+	margin-top: -125px;
+}
+.footBottonRight p{
+	font-size: 15px;
+	color: #9b9e9f;
+	bottom: 0px;
+}
+.footBottonRight  a{
+	text-decoration: none;
+	font-size: 15px;
+	color: #9b9e9f;
+}
+.footBottonRightP{
+	margin-left: 100px;
+}
+.footBottonRight img{
+	margin-bottom: 8px;
+	margin-right: 10px;
+}
+.QRCode{
+	width: 216px;
+	height: 115px;
+	/* overflow: hidden; */
+	float: right;
+	margin-top: -151px;
+}
+.QRCode p{
+	width: 90px;
+	line-height: 20px;
+	text-align: center;
+	font-size: 15px;
+	color: #9b9e9f;
+	margin-top: 10px;
+}
+.QRCode2{
+	float: right;
+	margin-top: -119px;
+}

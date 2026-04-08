@@ -1,0 +1,52 @@
+/* styles.css */
+
+
+.carousel-2 {
+    position: relative;
+    width: 1160px;
+	height: 150px;
+    max-width: 1200px;
+    overflow: hidden;
+    
+}
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+.carousel-images-2 img {
+    width: 370px;
+	height: 100px;
+    display: none;
+}
+
+.carousel-images-2 img.active {
+    display: block;
+}
+
+button {
+    position: absolute;
+    top: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+	width: 30px;
+	height: 55px;
+	font-size: 30px;
+}
+
+button.prev-2 {
+    left: 7px;
+	top: 60px;
+}
+
+button.next-2 {
+    right: 2px;
+	top: 60px;
+}
+
+button:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+

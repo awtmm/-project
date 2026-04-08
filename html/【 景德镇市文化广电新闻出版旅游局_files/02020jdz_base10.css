@@ -1,0 +1,1266 @@
+@charset "utf-8";
+
+html,
+body,
+div,
+dl,
+dt,
+dd,
+ul,
+ol,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+form,
+fieldset,
+input,
+textarea,
+p,
+blockquote,
+th,
+td,
+a {
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+html {
+  display: inline-block;
+  width: 100%;
+}
+img {
+  border: none;
+}
+a {
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+}
+strong {
+  font-weight: bold;
+}
+ul,
+ol,
+li,
+dt,
+dd {
+  list-style: none;
+}
+em,
+i {
+  font-style: normal;
+}
+.dis-in-b {
+  display: inline-block;
+}
+.fl {
+  float: left;
+}
+.fr {
+  float: right;
+}
+.clear {
+  clear: both;
+}
+.clearfix {
+  zoom: 1;
+}
+.clearfix:after {
+  content: '.';
+  display: block;
+  height: 0;
+  clear: both;
+  visibility: hidden;
+}
+
+
+body {
+  background: #eff7ff url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFWzXVBQBHEkk7yD5F5W%2BUSA%3D%3D/02020jdz1_bg0.png) center top no-repeat;
+}
+.wrapper {
+  width: 1200px;
+  margin: 0 auto;
+}
+.disnone {
+  display: none;
+}
+.mt10 {
+  margin-top: 10px;
+}
+.mt20 {
+  margin-top: 18px;
+}
+.mt30 {
+  margin-top: 30px !important;
+}
+.top {
+  height: 36px;
+}
+.top a,
+.top span {
+  color: #FFFFFF;
+  font: 14px/36px "微软雅黑";
+}
+.top a:hover,
+.top span:hover {
+  text-decoration: underline;
+}
+.top .rq {
+  margin-left: 20px;
+  color: #FFFFFF;
+  font: 14px/36px "微软雅黑";
+}
+.top .topr span,
+.top .topr a {
+  float: right;
+  margin: 0 4px;
+}
+.search {
+  width: 415px;
+  height: 42px;
+  display: block;
+  margin-top: 44px;
+  background: url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFgX0txKsY1oRNotXc0o1pXQ%3D%3D/02020jdz1_search0.png") no-repeat;
+}
+.search .srk {
+  width: 330px;
+  height: 42px;
+  outline: none;
+  border: none;
+  font: 14px/42px "微软雅黑";
+  padding-left: 20px;
+  background: none;
+}
+.search .ss {
+  width: 55px;
+  height: 42px;
+  outline: none;
+  border: none;
+  background: none;
+}
+.search .ss:hover {
+  cursor: pointer;
+}
+.header {
+  height: 130px;
+}
+.logo {
+  height: 96px;
+  margin-top: 17px;
+  font: bold 44px/96px "微软雅黑";
+  color: #ffffff;
+  padding-left: 110px;
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAdQgGy5ydeQLL%2B5ODxdf9GA%3D%3D/02020jdz_logo0.png) 10px center no-repeat;
+}
+.menu {
+  background-color: #226ebc;
+}
+.menu .menu-bg {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFsn59sFg4sa5HFzIa%2BVsCOQ%3D%3D/02020jdz1_menu0.png) right center no-repeat;
+}
+.menu a {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFsn59sFg4sa5HFzIa%2BVsCOQ%3D%3D/02020jdz1_menu0.png) left center no-repeat;
+  display: inline-block;
+  width: 200px;
+  float: left;
+  font: 18px/54px "微软雅黑";
+  text-align: center;
+}
+.menu a span {
+  font: 18px/54px "微软雅黑";
+  color: #FFFFFF;
+  padding-left: 40px;
+}
+.menu a.a1 span {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAOgoScrkizOHrssoDuQOcPg%3D%3D/02020jdz_menu10.png) left center no-repeat;
+}
+.menu a.a2 span {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAvs0JdFwblaE8NRseVa856g%3D%3D/02020jdz_menu20.png) left center no-repeat;
+}
+.menu a.a3 span {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAumqB1PSIZl0JGw_uW19p7Q%3D%3D/02020jdz_menu30.png) left center no-repeat;
+}
+.menu a.a4 span {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAB9ASkUWlAIODGGYxBZMW7w%3D%3D/02020jdz_menu40.png) left center no-repeat;
+}
+.menu a.a5 span {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAyx9ls9FgiyKuEOZSxLMkUQ%3D%3D/02020jdz_menu50.png) left center no-repeat;
+}
+.menu a.a6 span {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHA6qvwiWEUsxeuKPVUDYZkrQ%3D%3D/02020jdz_menu60.png) left center no-repeat;
+}
+.menu a:hover {
+  background-color: #0f5297;
+}
+
+
+.yqlj {
+  font: 16px/36px "微软雅黑";
+}
+.yqlj a {
+  font: 16px/36px "微软雅黑";
+}
+.links {
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.links dl {
+  display: inline-block;
+  float: left;
+  margin-right: 26px;
+  width: 280px;
+  height: 30px;
+  position: relative;
+}
+.links dl.mr0 {
+  margin-right: 0;
+}
+.links dt {
+  border-radius: 6px;
+  display: inline-block;
+  padding: 0 30px 0 20px;
+  width: 230px;
+  height: 30px;
+  overflow: hidden;
+  background: #fff url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAo3zPnRPCCt0KsgOgrWbz%2BQ%3D%3D/02020jdz_link0.png") no-repeat 258px center;
+  font: 14px/30px "微软雅黑";
+  color: #666666;
+}
+.links dt.active {
+  background: #fff url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHA5RV3ZVo_E8elr%2BuAPuuKPA%3D%3D/02020jdz_linkcur0.png") no-repeat 258px center;
+}
+.links dd {
+  display: none;
+  position: absolute;
+  left: 0;
+  bottom: 30px;
+  background: #fff;
+  width: 278px;
+  border: 1px solid #ddd;
+}
+.links dd li {
+  display: inline-block;
+  padding: 0 10px 0 20px;
+  width: 184px;
+  height: 30px;
+  background: #fff;
+  font: 14px/30px "微软雅黑";
+  color: #666;
+  cursor: pointer;
+}
+.links dd li.cur {
+  background: #f5f5f5;
+}
+.footer {
+  height: 100px;
+  background-color: #226ebc;
+  margin-top: 20px;
+  padding: 30px 0 0 0 ;
+}
+.footer .wrapper {
+  position: relative;
+}
+.foot1 {
+  position: absolute;
+  top: 10px;
+  left: 160px;
+}
+.foot2 {
+  position: absolute;
+  top: 12px;
+  right: 110px;
+}
+.foot-clj {
+  text-align: center;
+}
+.foot-clj span {
+  display: inline-block;
+  padding-left: 7px;
+}
+.foot-clj a,
+.foot-clj span {
+  padding-right: 4px;
+  font: 14px/28px "微软雅黑";
+  color: #ffffff;
+}
+.foot-clj a:hover {
+  color: #c00101;
+}
+.foot-p {
+  text-align: center;
+}
+.foot-p span {
+  padding: 0 4px;
+  font: 14px/28px "微软雅黑";
+  color: #8eacd6;
+}
+.foot-p img {
+  vertical-align: middle;
+}
+
+.index-fir {
+  margin: 30px auto;
+  text-align: center;
+}
+.index-fir a.titi {
+  font: bold 32px/40px "微软雅黑";
+  color: #226ebc;
+}
+.index-fir a.titi:hover {
+  color: #c00101;
+}
+.index-fir p {
+  font: 18px/36px "微软雅黑";
+  color: #666666;
+}
+.index-fir p a {
+  font: 18px/36px "微软雅黑";
+  color: #c00101;
+}
+.index-fir p a:hover {
+  font-weight: bold;
+}
+.gdtlist {
+  max-height: 134px;
+  min-height: 20px;
+}
+.cont-tab {
+  background-color: #FFFFFF;
+}
+.list-tab1 {
+  margin-right: 20px;
+  display: inline-block;
+  width: 540px;
+  margin-top: 20px;
+}
+.comtit {
+  border-bottom: 1px solid #e8e8e8;
+}
+.comtit a {
+  display: inline-block;
+  text-align: center;
+  float: left;
+  font: 20px/44px "微软雅黑";
+  color: #666666;
+  padding: 0 14px;
+  margin-right: 5px;
+}
+.comtit a:hover,
+.comtit a.cur {
+  font-weight: bold;
+  color: #226ebc;
+  margin-bottom: -1px;
+  border-bottom: 2px solid #226ebc;
+}
+ul.comlist1 {
+  margin-left: 10px;
+}
+ul.comlist1 li {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAVvGCbk6sUquJ6KW49j%2BIYA%3D%3D/02020jdz_comlist0.png) left center no-repeat;
+  padding-left: 14px;
+}
+ul.comlist1 li a {
+  font: 16px/36px "微软雅黑";
+  color: #555555;
+}
+ul.comlist1 li a:hover {
+  color: #c00101;
+}
+ul.comlist1 li label {
+  float: right;
+  color: #999999;
+  font: 16px/36px "微软雅黑";
+}
+ul.comlist1 li span {
+  float: right;
+  color: #999999;
+  font: 16px/36px "微软雅黑";
+}
+ul.comlist2 li {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAVvGCbk6sUquJ6KW49j%2BIYA%3D%3D/02020jdz_comlist0.png) left center no-repeat;
+  padding-left: 14px;
+  border-bottom: 1px solid #e8e8e8;
+}
+ul.comlist2 li a {
+  font: 16px/46px "微软雅黑";
+  color: #555555;
+}
+ul.comlist2 li a:hover {
+  color: #c00101;
+}
+ul.comlist2 li span {
+  float: right;
+  color: #999999;
+  font: 16px/46px "微软雅黑";
+}
+ul.comlist2 li label {
+  float: right;
+  color: #999999;
+  font: 16px/36px "微软雅黑";
+}
+.tab-more {
+  position: absolute;
+  top: 0;
+  right: 20px;
+}
+.tab-more a {
+  display: none;
+  font: bold 18px/46px "微软雅黑";
+  color: #226ebc;
+}
+.pr {
+  position: relative;
+}
+
+.ztzl {
+  padding-bottom: 20px;
+}
+.scrollPic {
+  position: relative;
+  margin-left: 20px;
+  width: 1160px;
+}
+.scrollPic .prev,
+.scrollPic .next {
+  position: absolute;
+  display: inline-block;
+  top: 22.5px;
+  width: 30px;
+  height: 55px;
+  cursor: pointer;
+  z-index: 99;
+}
+.scrollPic .prev {
+  left: 0;
+  background: url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHASXSRZCdRlzACeptFjE0j6A%3D%3D/02020jdz_gdtl0.png") no-repeat;
+}
+.scrollPic .next {
+  right: 0;
+  background: url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHA8LREtKjS58kIp0_VkxJJFw%3D%3D/02020jdz_gdtr0.png") no-repeat;
+}
+.scrollCon {
+  display: inline-block;
+  float: left;
+  width: 1160px;
+  height: 100px;
+  overflow: hidden;
+}
+.scrollCon ul li {
+  display: inline-block;
+  float: left;
+  width: 373px;
+  height: 100px;
+  margin-right: 20px;
+  overflow: hidden;
+}
+.scrollCon li a img {
+  width: 373px;
+  height: 100px;
+}
+
+.index-tab4 {
+  padding: 20px;
+  display: inline-block;
+  width: 760px;
+}
+.index-tab5 {
+  display: inline-block;
+  width: 380px;
+}
+.index-tit1 {
+  font: bold 16px/26px "微软雅黑";
+  color: #062b05;
+  border-bottom: 1px solid #ddeddd;
+  border-left: 4px solid #0e468c;
+  padding-left: 8px;
+}
+.index-zkzn-clj a {
+  margin-bottom: 1px;
+  margin-right: 1px;
+  display: inline-block;
+  float: left;
+  width: 107px;
+  padding-top: 70px;
+  font: 16px/22px "微软雅黑";
+  height: 28px;
+  text-align: center;
+  color: #333333;
+}
+.index-zkzn-clj a.a1 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFCZ5s9gE1YvM6rTrDKgO4MQ%3D%3D/02020jdz1_xxgk_010.png) center top no-repeat;
+}
+.index-zkzn-clj a.a2 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFo5tT%2BjqjYFEApMLW2VfqbA%3D%3D/02020jdz1_xxgk_030.png) center top no-repeat;
+}
+.index-zkzn-clj a.a3 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnF5MDdyJLvXHgQR%2B9Tg15MQQ%3D%3D/02020jdz1_xxgk_050.png) center top no-repeat;
+}
+.index-zkzn-clj a.a4 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFuvyr82BYVrTFnq_XJxtjIA%3D%3D/02020jdz1_xxgk_070.png) center top no-repeat;
+}
+.index-zkzn-clj a.a5 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnF_B1stYy9mPPX2Ekdvln_2w%3D%3D/02020jdz1_xxgk_090.png) center top no-repeat;
+}
+.index-zkzn-clj a.a6 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFEs0ig8vX2nXkwqrvzfWVuQ%3D%3D/02020jdz1_xxgk_110.png) center top no-repeat;
+}
+.index-zkzn-clj a.a7 {
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFoMa5sYJTfp_vYVAO5xWSfA%3D%3D/02020jdz1_xxgk_130.png) center top no-repeat;
+}
+.index-zkzn-clj a:hover {
+  color: #c00101;
+}
+.index-gsgg {
+  margin-top: 20px;
+  font: 18px/44px "微软雅黑";
+  color: #FFFFFF;
+  background-color: #226ebc;
+  display: inline-block;
+  padding: 0 20px;
+}
+.pica {
+  display: block;
+}
+.hygq-clj {
+  margin-left: 14px;
+}
+.hygq-clj a {
+  display: inline-block;
+  float: left;
+  margin: 0px 4px 24px 4px;
+  width: 106px;
+  height: 40px;
+  color: #FFFFFF;
+  font: 16px/30px "微软雅黑";
+  padding-top: 44px;
+  text-align: center;
+}
+.hygq-clj a.a1 {
+  background: #2282bc url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFWwykdZ4e1_oG1pkpXW5sRA%3D%3D/02020jdz1_zxhy10.png) center 16px no-repeat;
+}
+.hygq-clj a.a2 {
+  background: #22bc97 url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFcF3KjG3mMlqA45kaqFROeg%3D%3D/02020jdz1_zxhy20.png) center 12px no-repeat;
+}
+.hygq-clj a.a3 {
+  background: #ea584b url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFM5EmiV2qQbapf53bCmX9Sg%3D%3D/02020jdz1_zxhy30.png) center 10px no-repeat;
+}
+.hygq-clj a:hover {
+  font-weight: bold;
+}
+.gsgg-ul {
+  padding: 10px 14px;
+}
+.index-pfk {
+  position: fixed;
+  bottom: 170px;
+  right: 20px;
+}
+.index-pfk .gban {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+}
+
+.gl-cont {
+  padding: 20px;
+}
+
+.mbx {
+  padding-top: 10px;
+  color: #666666;
+  height: 36px;
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFuE5hffFx0uMF46M6ipfqPA%3D%3D/02020jdz1_mbx0.png) 4px 18px no-repeat;
+  border-bottom: 1px solid #e8e8e8;
+  padding-left: 26px;
+  margin-left: 10px;
+  font: 14px/36px "微软雅黑";
+}
+.mbx a {
+  font: 14px/36px "微软雅黑";
+  color: #666666;
+}
+.mbx a:hover {
+  color: #c00101;
+}
+.mbx span {
+  font: 14px/36px "微软雅黑";
+  color: #666666;
+}
+
+.fy-left {
+  display: inline-block;
+  float: left;
+  width: 240px;
+}
+.fy-right {
+  display: inline-block;
+  float: right;
+  width: 900px;
+}
+.fy-tit {
+  border-bottom: 1px solid #e6e6e6;
+}
+.fy-tit span {
+  display: inline-block;
+  font: bold 18px/38px "微软雅黑";
+  color: #0e468c;
+  padding: 0 20px;
+  border-bottom: 1px solid #0e468c;
+}
+.fymenu dt {
+  margin-top: 5px;
+  text-align: center;
+  color: #0e468c;
+  height: 50px;
+  border: 1px solid #004a98;
+  font: 18px/50px "微软雅黑";
+}
+.fymenu dt.cur {
+  background: #004a98;
+}
+.fymenu dt {
+  width: 240px;
+  display: block;
+  font: 18px/50px "微软雅黑";
+  color: #FFFFFF;
+}
+.fymenu dt.cur a,
+.fymenu dt a:hover {
+  background: #004a98;
+  color: #FFFFFF;
+  font: 18px/50px "微软雅黑";
+}
+.fymenu dd p {
+  text-align: center;
+  background: #f8f8f8;
+}
+.fymenu dd p a {
+  font: 16px/26px "微软雅黑";
+  color: #333333;
+  padding:7px 5px;
+  display:block;
+}
+.fymenu dd p a:hover,
+.fymenu dd p a.cur {
+  color: #004a98;
+}
+
+.gl-page {
+  text-align: center;
+}
+.page {
+  display: inline-block;
+  padding: 20px 0px;
+  height: 25px;
+  overflow: hidden;
+}
+.page span,
+.page a {
+  margin: 3px;
+  display: inline-block;
+  float: left;
+  font: 12px/23px "微软雅黑";
+  color: #0e468c;
+}
+.page a {
+  padding: 0 7px;
+  border: 1px solid #0e468c;
+}
+.page a.btn {
+  padding: 0;
+  width: 62px;
+  height: 23px;
+  text-align: center;
+}
+.page a.cur,
+.page a:hover {
+  background: #0e468c;
+  border-color: #0e468c;
+  color: #fff;
+}
+
+.xl h4 {
+  font: bold 28px/40px "微软雅黑";
+  color: #0e468c;
+  text-align: center;
+}
+.xl h6 {
+  font: bold 20px/40px "微软雅黑";
+  text-align: center;
+}
+.xl .jcxx {
+  margin-top: 20px;
+  border-bottom: 1px solid #e8e8e8;
+}
+.xl .jcxx span {
+  font: 16px/36px "微软雅黑";
+  color: #999999;
+  margin-right: 30px;
+}
+.xl .jcxx .fx {
+  margin-top: 10px;
+}
+.xl .content {
+  padding: 20px;
+  font: 16px/36px "微软雅黑";
+  color: #333333;
+}
+.xl .content p {
+  text-indent: 2em;
+  font: 16px/36px "微软雅黑";
+  color: #333333;
+}
+.xl .content img {
+  margin: 20px auto;
+  display: block;
+  text-align: center;
+  max-width: 100%;
+}
+.fj a {
+  font: 16px/36px "微软雅黑";
+  color: #3c7cff;
+  padding-left: 6px;
+}
+.fj a img {
+  margin-right: 6px;
+}
+.fj a:hover {
+  text-decoration: underline;
+}
+.com-tit2 {
+  border-bottom: 1px solid #e8e8e8;
+}
+.com-tit2 span {
+  display: inline-block;
+  font: bold 18px/38px "微软雅黑";
+  color: #0e468c;
+  padding: 0 14px;
+  border-bottom: 1px solid #0e468c;
+}
+.com-tit2 .wyzx {
+  display: inline-block;
+  float: right;
+  font: 16px/38px "微软雅黑";
+  background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAqhBPxrGUccJiePfUWUbd6Q%3D%3D/02020jdz_wyzx0.png) left center no-repeat;
+  padding-left: 26px;
+  margin-right: 10px;
+}
+.com-tit2 .wyzx:hover {
+  text-decoration: underline;
+  color: #c00101;
+}
+.xl-fhdb {
+  display: inline-block;
+  width: 68px;
+  height: 68px;
+  position: fixed;
+  bottom: 180px;
+  right: 20px;
+}
+
+.hdjl-table th {
+  font: 18px/40px "微软雅黑";
+  color: #fff;
+  background-color: #0e468c;
+}
+.hdjl-table th.th1 {
+  width: 160px;
+}
+.hdjl-table th.th2 {
+  width: 270px;
+}
+.hdjl-table th.th3 {
+  width: 80px;
+}
+.hdjl-table th.th4 {
+  width: 110px;
+}
+.hdjl-table th.th5 {
+  width: 116px;
+}
+.hdjl-table th.th6 {
+  width: 116px;
+}
+.hdjl-table td {
+  border-bottom: 1px solid #e8e8e8;
+  text-align: center;
+  font: 16px/48px "微软雅黑";
+  color: #333333;
+}
+.hdjl-table td a {
+  font: 16px/48px "微软雅黑";
+  color: #333333;
+  display: block;
+  text-align: left;
+}
+.hdjl-table td a:hover {
+  color: #c00101;
+}
+
+.FX_PageDiv {
+  width: 100%;
+  height: 22px;
+  padding: 14px 0;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.Fx_PageDiv2_span1 {
+  float: left;
+  padding-left: 25px;
+  padding-top: 3px;
+  font: 12px/20px "微软雅黑";
+}
+.Fx_PageDiv2_span1 span {
+  color: #C00;
+}
+.Fx_PageDiv2_span2 {
+  float: right;
+  padding-right: 25px;
+}
+.Fx_PageDiv2_span2 span {
+  padding: 2px 8px;
+  color: #333;
+  font: 12px/20px "微软雅黑";
+  text-align: center;
+  display: block;
+  cursor: pointer;
+  float: left;
+  margin-right: 5px;
+  border: 1px solid #CCC;
+}
+.Fx_PageDiv2_span2 strong {
+  padding: 2px 8px;
+  color: #C00;
+  font: 12px/20px "微软雅黑";
+  text-align: center;
+  display: block;
+  cursor: pointer;
+  float: left;
+  margin-right: 5px;
+  border: 1px solid #CCC;
+  background-color: #EEE;
+}
+.Fx_PageDiv2_tospan {
+  font-size: 16px;
+}
+.page_direct {
+  width: 40px;
+  text-align: center;
+  margin-left: 2px;
+  margin-right: 2px;
+  font-size: 16px;
+}
+
+.hdlb {
+  padding: 10px 10px 10px 0;
+}
+
+.hfnr {
+  width: 960px;
+  margin: 0 auto;
+}
+.hfnr .hf-tit {
+  display: table-cell;
+  vertical-align: middle;
+  float: left;
+  width: 160px;
+  text-align: center;
+  background-color: ;
+}
+.hfnr .hf-tit strong {
+  color: #FFFFFF;
+  font: 16px/44px "微软雅黑";
+}
+.hfnr td {
+  background-color: #f7fafc;
+  font: 16px/24px "微软雅黑";
+  color: #666666;
+  border-bottom: 1px solid #FFFFFF;
+}
+.hfnr td.a1 {
+  width: 770px;
+  padding: 10px 15px;
+}
+.hfnr td.a2 {
+  width: 290px;
+  padding: 10px 15px;
+}
+.hfnr td.tt {
+  padding: 10px 0;
+  width: 160px;
+  background-color: #73b1e3;
+  color: #FFFFFF;
+  text-align: center;
+}
+.hfnr td.ts {
+  font: 14px/18px "微软雅黑";
+  color: #0054ff;
+  background-color: #FFFFFF;
+  padding: 0 8px;
+}
+input.tjk {
+  display: block;
+  width: 140px;
+  font: 16px/46px "微软雅黑";
+  background-color: #f35b00;
+  border-radius: 4px;
+  color: #FFFFFF;
+  margin: 30px auto;
+  outline: none;
+  border: 1px solid #f35b00;
+}
+input.tjk:hover {
+  cursor: pointer;
+}
+.hfk {
+  margin-bottom: 1px;
+}
+
+.biaodan {
+  margin: 30px;
+}
+.biaodan .mk {
+  float: left;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 10px;
+  display: inline-block;
+}
+.biaodan .mk.long {
+  display: block;
+}
+.biaodan .mk.long input {
+  width: 694px;
+}
+.biaodan .mk i {
+  color: red;
+  font: 14px/32px "微软雅黑";
+  text-align: right;
+}
+.biaodan .mk span {
+  width: 110px;
+  display: inline-block;
+  font: 14px/32px "微软雅黑";
+  color: #333333;
+  float: left;
+  text-align: right;
+}
+.biaodan .mk strong {
+  display: inline-block;
+  float: left;
+  font: 14px/32px "微软雅黑";
+}
+.biaodan .mk input {
+  border: 1px solid #e8e8e8;
+  width: 280px;
+  height: 32px;
+  padding: 0 4px;
+  float: left;
+}
+.biaodan .mk input.isgk {
+  width: 16px;
+  height: 16px;
+  background-color: #fff;
+  margin: 7px 10px;
+  border: none;
+}
+.biaodan .mk input.hffs {
+  width: 16px;
+  height: 16px;
+  background-color: #fff;
+  margin: 7px 10px;
+  border: none;
+}
+.biaodan .mk input.bt {
+  width: 680px;
+}
+.biaodan .mk input.scfj {
+  width: 603px;
+}
+.biaodan .mk select {
+  border: 1px solid #e3e3e3;
+  width: 253px;
+  height: 30px;
+  float: left;
+}
+.biaodan .mk textarea {
+  width: 680px;
+  height: 164px;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  float: left;
+}
+.biaodan .mk .nr {
+  line-height: 174px;
+  vertical-align: bottom;
+}
+.biaodan .mk a.kasc {
+  background-color: #e1e1e1;
+  display: inline-block;
+  font: 14px/30px "微软雅黑";
+  color: #333;
+  margin-left: 6px;
+  padding: 0 4px;
+  float: left;
+}
+.biaodan .mk .yzm {
+  display: inline-block;
+  width: 84px;
+  height: 30px;
+  float: left;
+  margin-left: 30px;
+}
+.biaodan .xtxx {
+  margin-top: 10px;
+  display: inline-block;
+  float: left;
+  font: 14px/32px "微软雅黑";
+  color: #d43c00;
+}
+.biaodan .tjan {
+  text-align: center;
+}
+.biaodan input.tj {
+  display: inline-block;
+  width: 155px;
+  font: 16px/46px "微软雅黑";
+  background-color: #f35b00;
+  border-radius: 4px;
+  color: #FFFFFF;
+  margin: 30px;
+  outline: none;
+  border: 1px solid #FFFFFF;
+}
+.biaodan input.tj:hover {
+  cursor: pointer;
+}
+.biaodan input.tj.cz {
+  background-color: #b4c2d0;
+}
+
+.xl-tab1 {
+  border: 8px solid #f3f3f3;
+  padding: 14px 30px;
+  margin: 30px;
+}
+.xl-tab1 span {
+  display: inline-block;
+  width: 350px;
+  font: 14px/30px "微软雅黑";
+}
+.xl-tab1 strong {
+  margin-right: 10px;
+}
+
+.dczj-list {
+  padding: 20px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+.dczj-list .zt {
+  display: inline-block;
+  float: left;
+  width: 60px ;
+  height: 50px;
+  border-radius: 8px;
+  color: #FFFFFF;
+  font: 14px/50px "微软雅黑";
+  margin-right: 20px;
+  text-align: center;
+}
+.dczj-list .zt.a1 {
+  background-color: #00b6eb;
+}
+.dczj-list .zt.a2 {
+  background-color: #f32c00;
+}
+.dczj-list a {
+  display: block;
+  font: 16px/16px "微软雅黑";
+  color: #333333;
+}
+.dczj-list a:hover {
+  color: #c00101;
+}
+.dczj-list p {
+  margin-top: 14px;
+  font: 14px/20px "微软雅黑";
+  color: #999999;
+}
+.dczj-list p span {
+  margin-right: 20px;
+}
+.tjbd {
+  margin: 30px 0;
+}
+.tjbd .mk {
+  float: left;
+  margin-right: 20px;
+  margin-top: 10px;
+  display: inline-block;
+}
+.tjbd .mk i {
+  color: red;
+  font: 14px/32px "微软雅黑";
+  text-align: right;
+}
+.tjbd .mk span {
+  width: 110px;
+  display: inline-block;
+  font: 14px/32px "微软雅黑";
+  color: #333333;
+  float: left;
+  text-align: right;
+}
+.tjbd .mk strong {
+  display: inline-block;
+  float: left;
+  font: 14px/32px "微软雅黑";
+}
+.tjbd .mk input {
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #e8e8e8;
+  font: 14px/32px "微软雅黑";
+  width: 280px;
+  height: 32px;
+  padding: 0 4px;
+  float: left;
+}
+.tjbd .mk textarea {
+  font: 14px/32px "微软雅黑";
+  width: 680px;
+  outline: none;
+  height: 164px;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  float: left;
+}
+.tjbd .mk .nr {
+  line-height: 174px;
+  vertical-align: bottom;
+}
+.tjbd .mk .yzm {
+  display: inline-block;
+  width: 84px;
+  height: 30px;
+  float: left;
+  margin-left: 30px;
+}
+.tjbd .xtxx {
+  margin-top: 10px;
+  display: inline-block;
+  float: left;
+  font: 14px/32px "微软雅黑";
+  color: #d43c00;
+}
+.tjbd .tjan {
+  text-align: center;
+}
+.tjbd input.tj {
+  display: inline-block;
+  width: 155px;
+  font: 16px/46px "微软雅黑";
+  background-color: #f35b00;
+  border-radius: 4px;
+  color: #FFFFFF;
+  margin: 30px;
+  outline: none;
+  border: 1px solid #FFFFFF;
+}
+.tjbd input.tj:hover {
+  cursor: pointer;
+}
+.tjbd input.tj.cz {
+  background-color: #b4c2d0;
+}
+.tjbd-tab {
+  margin-top: 20px;
+}
+.tjbd-tab span,
+.tjbd-tab p {
+  display: inline-block;
+  font: 14px/30px "微软雅黑";
+  color: #333;
+  float: left;
+  margin-left: 0px;
+  margin-top: 18px;
+}
+.tjbd-tab span i,
+.tjbd-tab p i {
+  color: #e00000;
+}
+.tjbd-clj {
+  float: left;
+  display: inline-block;
+  padding: 0px 20px;
+  font: 16px/40px "微软雅黑";
+  color: #00b6eb;
+  border: 1px solid #00b6eb;
+  border-radius: 4px;
+}
+.tjbd-clj:hover {
+  color: #c00101;
+  border: 1px solid #c00101;
+}
+
+.wzdt-cont {
+  padding: 20px;
+}
+.wzdt-cont a.yjlm {
+  display: block;
+  margin-left: 14px;
+  font: 20px/40px "微软雅黑";
+  color: #006ddc;
+}
+.wzdt-cont a.yjlm:hover {
+  color: #c00101;
+}
+.wzdt-cont .ejlm {
+  background-color: #f4f4f4;
+  margin-bottom: 20px;
+}
+.wzdt-cont .ejlm a,
+.wzdt-cont .ejlm span {
+  float: left;
+  display: inline-block;
+  padding: 0 14px;
+  font: 16px/50px "微软雅黑";
+  color: #666666;
+}
+.wzdt-cont .ejlm a:hover,
+.wzdt-cont .ejlm span:hover {
+  color: #c00101;
+}
+
+.ewm {
+  position: relative;
+}
+.zkhyc {
+  position: absolute;
+  left: -26px;
+  display: none;
+  padding-top: 2px;
+  width: 90px;
+}
+.zkhyc img {
+  width: 100%;
+}
+.tab-more {
+  display: none;
+}
+
+
+
+.content table{
+	border-bottom:1px solid #7d7d7d;
+	border-left:1px solid #7d7d7d;
+}
+.content table td{
+	border-top:1px solid #7d7d7d;
+	border-right:1px solid #7d7d7d;
+}

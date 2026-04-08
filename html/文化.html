@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+	</head>
+	<style>
+		*{
+			margin: 0;
+			padding: 0;
+		}
+		.center{
+			width: 1200px;
+			margin: 0 auto;
+		}
+		.FatherBank{
+			background:url("图片/02020jdz1_bg0%20(1).png") no-repeat;
+		}
+		.father{
+			height: 1766px;
+			overflow: hidden;
+		}
+		.bankz{
+			overflow: hidden;
+		}
+		.bank1{
+			color: #ffffff;
+			font-size: 14px;
+		}
+		.bankz1{
+			float: left;
+			overflow: hidden;
+			margin-right: 700px;
+		}
+		.bankz2 p{
+			color: #ffffff;
+			font-size: 14px;
+			float: left;
+			overflow: hidden;
+		}
+		.bank2{
+			float: left;
+			border-right: solid #FFFFFF;
+			padding-right:8px;
+			padding-left: 8px;
+		}
+		.bank3{
+			float: left;
+			border-right: solid #FFFFFF;
+			padding-right:8px;
+			padding-left: 8px;
+		}
+		.bank4{
+			float:left;
+			border-right: solid #FFFFFF;
+			padding-right:8px;
+			padding-left: 8px;
+		}
+		.bank5{
+			float:left;
+			padding-right:8px;
+			padding-left: 8px;
+		}
+		.bank6{
+			float: left;
+			padding-top: 20px;
+		}
+		.bank7{
+			float: left;
+			width: 700px;
+			height: 96px;
+			color: #FFFFFF;
+			font-size: 44px;
+			padding-top: 40px;
+		}
+		.bank8{
+			height: 42px;
+			width: 405px;
+			padding-top: 50px;
+			float: left;
+		}
+		.bankz4{
+			background-color:#226ebc;
+			height: 54px;
+		}
+		.shou li{
+			color: #FFFFFF;
+			height: 54px;
+			font-size:18px;
+			line-height: 54px;
+			padding-left: 85px;
+			padding-right: 40px;
+			border-left: solid  darkgray;
+			list-style-type: none;
+			float: left;
+		}
+		.father1{
+			background-color: #226EBC;
+			height: 54px;
+		}
+		.bank10{
+			border-right: solid  darkgray;
+		}
+		.shouz{
+			position: relative;
+		}
+		.shou1{
+			position: absolute;
+			left: 50px;
+			top: 15px;
+		}
+		.shou2{
+			position: absolute;
+			left: 240px;
+			top: 15px;
+		}
+		.shou3{
+			position: absolute;
+			left: 435px;
+			top: 15px;
+		}
+		.shou4{
+			position: absolute;
+			left: 635px;
+			top: 15px;
+		}
+		.shou5{
+			position: absolute;
+			left: 830px;
+			top: 15px;
+		}
+		.shou6{
+			position: absolute;
+			left: 1035px;
+			top: 15px;
+		}
+		.father2{
+			margin-bottom: 0px;
+		}
+		.zhu{
+			width: 1200px;
+			background-color: #FFFFFF;
+		}
+		.dang li{
+			list-style-type: none;
+			color: #666666;
+			font-size: 14px;
+			float: left;
+			overflow: hidden;
+		}
+		.dang{
+			border-bottom:solid #F3F3F3 2px;
+			margin-left: 5px;
+		}
+		.dang{
+			height: 47px;
+			width: 1190px;
+		}
+		.dang1{
+			height: 47px;
+			padding-top: 15px;
+			padding-left: 20px;
+			}
+		.dang2{
+			height: 18px;
+			padding-left: 10px;
+			padding-top: 15px;
+		}
+		.Gongkaiz{
+			margin: 30px;
+			padding: 14px 30px;
+			border: 8px solid #f3f3f3;
+			overflow: hidden;
+		}
+		.Gongkai1 li{
+			list-style-type: none;
+			width: 350px;
+			height: 30px;
+			float: left;
+		}
+		.s{
+			font-weight: bold;
+			color: #333;
+			font-size: 14px;
+		}
+		h4{
+				color: #0E468C;
+				font-size: 28px;
+				height: 40px;
+				margin-top: 30px;
+				margin-left: 250px;
+				margin-bottom: 20px;
+		}
+		.wenzi1{
+			border-bottom: #999999 solid 1px;
+			color: #999999;
+			font-size: 16px;
+			margin-right: 30px;
+			margin-left: 20px;
+			margin-bottom: 30px;
+			overflow: hidden;
+		}
+		.wen2{
+			float: left;
+			margin-right: 50px;
+		}
+		.wen3{
+			float: left;
+			margin-right: 50px;
+		}
+		.wen4{
+			float: left;
+			margin-right: 50px;
+		}
+		.wen5{
+			color: #333333;
+			margin: 0px 240px;
+			font-size: 28px;
+			height: 88px;
+			padding: 20px 0px;
+		}
+		.wen7{
+			color: #333333;
+			font-size: 19px;
+			font-family: "仿宋";
+			text-indent: 2em;
+			margin-left: 60px;
+			margin-top: 40px;
+			margin-bottom: 30px;
+		}
+		.wen6{
+			color: #333333;
+			font-size: 19px;
+			font-family: "仿宋";
+			margin-left: 60px;
+			margin-right: 60px;
+			text-indent: 2em;
+			line-height: 40px;
+		}
+		.wen8{
+			margin-left: 500px;
+			padding-top: 30px;
+			padding-bottom: 30px;
+		}
+		.FatherBank1{
+			background-color: #EFF7FF;
+		}
+		.father0{
+			margin-top: 0px;
+			padding-bottom: 20px;
+		}
+		.bottomz{
+			background-color: #FFFFFF;
+		}
+		.bottom{
+			padding-bottom: 20px;
+			padding-right: 20px;
+		}
+		.wenzi4{
+			margin-top: 40px;
+			margin-top: 20px;
+		}
+		.laiyuan{
+			margin-bottom: 50px;
+			margin-left: 20px;
+			color: #7f7f7f;
+			font-size: 16px;
+		}
+		.xiaoguan{
+			padding-bottom: 20px;
+			margin-left: 20px;
+			color: #333333;
+			font-size: 12px;
+			font-weight: 700;
+		}
+		.FatherBank1{
+			background-color: #EFF7FF;
+		}
+		.father0{
+			margin-top: 0px;
+			padding-bottom: 20px;
+		}
+		.bottomz{
+			background-color: #FFFFFF;
+		}
+		.bottom{
+			padding-bottom: 20px;
+			padding-right: 20px;
+		}
+		.wenzi5{
+			margin-top: 60px;
+			margin-left: 20px;
+		}
+		.zi1{
+			color: #333333;
+			font-size: 12px;
+			font-weight: 700;
+		}
+		.BottomBack{
+			background-color: #226EBC;
+		}
+		.BottomBackz{
+			height: 130px;
+		}
+		.one{
+			font-size: 14px;
+			color: #ffffff;
+			margin: 0px 4px;
+		}
+		.sc{
+			border-left: solid #FFFFFF 2px;
+			border-right: solid #FFFFFF 2px;
+			padding: 0px 10px;
+			margin: 0px 10px;
+		}
+		.two{
+			font-size: 14px;
+			color: #8eacd6;
+			margin-right: 3px;
+		}
+		.BottomBack2{
+			text-align: center;
+			padding-top: 30px;
+		}
+		.BottomBack1{
+			position: relative;
+		}
+		.JiGuang{
+			position: absolute;
+			top: 30px;
+			left: 50px;
+		}
+		.three{
+			font-size: 14px;
+			color: #8eacd6;
+			margin-left: 30px;
+		}
+		.zhengfu{
+			position: absolute;
+			top: 30px;
+			right: 0px;
+		}
+		.gongan{
+			position: absolute;
+			top:72px;
+			left: 690px;
+		}
+		</style>
+	<body>
+		<div class="FatherBank">
+			<div class="father">
+				<div class="bankz">
+					<div class="center bank">
+						<div class="bankz1">
+							<p class="bank1">市政府门户网站</p>
+						</div>
+						<div class="bankz2">
+							<p class="bank2">@国务院 我来说</p>
+							<p class="bank3">用户空间</p>
+							<p class="bank4">无障碍浏览</p>
+							<p class="bank5">繁體中文</p>
+						</div>
+						<div class="bankz3">
+							<div class="bank6"><img src="图片/02020jdz_logo0.png"/></div>
+							<p class="bank7">景德镇市文化广电新闻出版旅游局</p>
+							<div class="bank8"><img src="图片/微信图片_20240612084139.png"/></div>
+						</div>
+					</div>
+				</div>
+				<div class="father1">
+					<div class="center shouz">
+							<div class="shou">
+								<ul>
+									<li class="bank9">首&nbsp;&nbsp;&nbsp;&nbsp;页</li>
+									<li class="bank9">政务资讯</li>
+									<li class="bank9">政务公开</li>
+									<li class="bank9">政务服务</li>
+									<li class="bank9">政民互动</li>
+									<li class="bank10">公共服务</li>
+								</ul>
+							</div>
+							<div class="BankTu">
+								<div class="shou1"><img src="图片/02020jdz_menu10.png"/></div>
+								<div class="shou2"><img src="图片/02020jdz_menu20.png"/></div>
+								<div class="shou3"><img src="图片/02020jdz_menu30.png"/></div>
+								<div class="shou4"><img src="图片/02020jdz_menu40.png"/></div>
+								<div class="shou5"><img src="图片/02020jdz_menu50.png"/></div>
+								<div class="shou6"><img src="图片/02020jdz_menu60.png"/></div>
+							</div>
+					</div>
+				</div>
+				<div class="father2">
+					<div class="zhu center">
+						<div class="dang">
+							<ul>
+								<li class="dang1"><img src="图片/02020jdz1_mbx0.png"</li>
+								<li class="dang2">当前位置：</li>
+								<li class="dang2">首页</li>
+								<li class="dang2">></li>
+								<li class="dang2">政务公开</li>
+								<li class="dang2">></li>
+								<li class="dang2">法定主动公开内容</li>
+								<li class="dang2">></li>
+								<li class="dang2">政策文件</li>
+								<li class="dang2">></li>
+								<li class="dang2">本级文件</li>
+							</ul>
+						</div>
+						<div class="Gongkai">
+							<div class="Gongkaiz">
+								<div class="Gongkai1">
+										<ul>
+											<li><span class="s">公开方式:</span>主动公开</li>
+											<li><span class="s">有效期:</span>长期有效</li>
+											<li><span class="s">公开时限:</span>长期公开</li>
+											<li><span class="s">公开范围:</span>面向全社会</li>
+											<li><span class="s">信息索取号:</span>05440377X/2024-04597</li>
+										</ul>
+								</div>
+							</div>
+						</div>
+						<div class="wenzi">
+							<h4>文化和旅游部关于修改《娱乐场所管理办法》的决定</h4>
+							<div class="wenzi1">
+								<div class="wen2">
+									<span>来源：</span>
+									<span class="wen1">景德镇市文化广电新闻出版旅游局 </span>
+								</div>
+								<div class="wen3">
+									<span>发布时间：</span>
+									<span>2024-02-07 10:33 </span>
+								</div>
+								<div class="wen4">
+									<span>访问量：</span>
+									<span >90次</span>
+								</div>
+							</div>
+							<div class="wenzi2">
+								<p class="wen5">文化和旅游部关于修改《娱乐场所管理办法》的决定</p>
+								<p class="wen7">（中华人民共和国文化和旅游部令第10号公布　《文化和旅游部关于修改〈娱乐场所管理办法〉的决定》已经2022年4月27日文化和旅游部部务会议审议通过，自公布之日起施行）</p>
+								<p class="wen6">文化和旅游部决定对《娱乐场所管理办法》作如下修改：</p>
+								<p class="wen6">一、将第六条第一款第四项修改为“《中华人民共和国未成年人保护法》规定的学校、幼儿园周围”，第二款修改为“娱乐场所与学校、幼儿园、医院、机关距离及其测量方法由省级人民政府文化和旅游主管部门规定”。</p>
+								<p class="wen6">二、将第七条第二项“环境噪声”修改为“噪声污染防治”。</p>
+								<p class="wen6">三、将第九条中的“中外合资经营、中外合作经营”修改为“外商投资”。</p>
+								<p class="wen6">四、将第十一条第一款第三项“身份证明”修改为“有效身份证件”；删去第十一条第一款第六项，将第二款修改为“有关法律、行政法规规定需要办理消防、卫生、环境保护等审批手续的，从其规定”。</p>
+								<p class="wen6">五、将第十五条修改为“娱乐场所改建、扩建营业场所或者变更场地的，变更投资人员以及娱乐经营许可证载明事项的，应当向原发证机关申请重新核发娱乐经营许可证”。</p>
+								<p class="wen6">六、将第十九条修改为“娱乐场所法定代表人或者主要负责人是维护本场所经营秩序的第一责任人，是本场所安全生产的第一责任人”</p>
+								<p class="wen6">七、将第二十四条修改为“娱乐场所应当在显著位置悬挂娱乐经营许可证、未成年人禁入或者限入标志，标志应当注明举报电话”。</p>
+								<p class="wen6">八、将第二十六条修改为“文化和旅游主管部门应当建立娱乐场所信用管理档案，记录被文化和旅游主管部门、公安机关、市场监督管理部门、消防救援机构、负有噪声污染防治监督管理职责的部门实施处罚的情况以及娱乐场所法定代表人、主要负责人、投资人等信息”。</p>
+								<p class="wen6">九、将第二十八条修改为“违反《条例》规定，擅自从事娱乐场所经营活动的，由县级以上人民政府文化和旅游主管部门依照《条例》第四十一条采取责令关闭等方式予以取缔，有违法所得的，依照《中华人民共和国行政处罚法》第二十八条予以没收；符合严重失信主体情形的，依照有关规定予以认定并实施相应信用管理措施”。</p>
+								<p class="wen6">十、将第四条、第八条、第九条、第十条、第十二条、第十三条、第十四条、第二十一条、第二十二条、第二十三条、第二十五条、第二十七条、第二十九条、第三十条、第三十一条、第三十二条、第三十三条、第三十四条等中的“文化主管部门”修改为“文化和旅游主管部门”。</p>
+								<p class="wen6">十一、将第十七条中的“工商营业执照”修改为“营业执照”；将第十八条中的“工商行政管理部门”修改为“市场监督管理部门”。</p>
+								<p class="wen6">本决定自公布之日起施行。</p>
+								<p class="wen6">《娱乐场所管理办法》根据本决定作相应修改，重新公布。</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="FatherBank1">
+			<div class="father0">
+				<div class="bottomz center">
+					<div class="bottom">
+						<div class="wenzi2">
+							<p class="wen8">娱乐场所管理办法 　</p>
+							<p class="wen7">（2013年2月4日文化部令第55号发布。根据2017年12月15日《文化部关于废止和修改部分部门规章的决定》第一次修订。根据2022年5月13日《文化和旅游部关于修改〈娱乐场所管理办法〉的决定》第二次修订。）</p>
+							<p class="wen6">　第一条  为了加强娱乐场所经营活动管理，维护娱乐场所健康发展，满足人民群众文化娱乐消费需求，根据《娱乐场所管理条例》（以下简称《条例》），制定本办法。</p>
+							<p class="wen6">第二条  《条例》所称娱乐场所，是指以营利为目的，向公众开放、消费者自娱自乐的歌舞、游艺等场所。歌舞娱乐场所是指提供伴奏音乐、歌曲点播服务或者提供舞蹈音乐、跳舞场地服务的经营场所；游艺娱乐场所是指通过游戏游艺设备提供游戏游艺服务的经营场所。</p>
+							<p class="wen6">其他场所兼营以上娱乐服务的，适用本办法。</p>
+							<p class="wen6">第三条  国家鼓励娱乐场所传播民族优秀文化艺术，提供面向大众的、健康有益的文化娱乐内容和服务；鼓励娱乐场所实行连锁化、品牌化经营。</p>
+							<p class="wen6">第四条  县级以上人民政府文化和旅游主管部门负责所在地娱乐场所经营活动的监管，负责娱乐场所提供的文化产品的内容监管，负责指导所在地娱乐场所行业协会工作。</p>
+							<p class="wen6">第五条  娱乐场所行业协会应当依照国家有关法规和协会章程的规定，制定行业规范，加强行业自律，维护行业合法权益。</p>
+							<p class="wen6">第六条  娱乐场所不得设立在下列地点：</p>
+							<p class="wen6">（一）房屋用途中含有住宅的建筑内；</p>
+							<p class="wen6">（二）博物馆、图书馆和被核定为文物保护单位的建筑物内；</p>
+							<p class="wen6">（三）居民住宅区；</p>
+							<p class="wen6">（四）《中华人民共和国未成年人保护法》规定的学校、幼儿园周围；</p>
+							<p class="wen6">（五）依照《医疗机构管理条例》及实施细则规定取得《医疗机构执业许可证》的医院周围；</p>
+							<p class="wen6">（六）各级中国共产党委员会及其所属各工作部门、各级人民代表大会机关、各级人民政府及其所属各工作部门、各级政治协商会议机关、各级人民法院、检察院机关、各级民主党派机关周围；</p>
+							<p class="wen6">（七）车站、机场等人群密集的场所；</p>
+							<p class="wen6">（八）建筑物地下一层以下（不含地下一层）；</p>
+							<p class="wen6">（九）与危险化学品仓库毗连的区域，与危险化学品仓库的距离必须符合《危险化学品安全管理条例》的有关规定。</p>
+							<p class="wen6">娱乐场所与学校、幼儿园、医院、机关距离及其测量方法由省级人民政府文化和旅游主管部门规定。</p>
+							<p class="wen6">第七条  依法登记的娱乐场所申请从事娱乐场所经营活动，应当符合以下条件：</p>
+							<p class="wen6">（一）有与其经营活动相适应的设施设备，提供的文化产品内容应当符合文化产品生产、出版、进口的规定；</p>
+							<p class="wen6">（二）符合国家治安管理、消防安全、噪声污染防治等相关规定；</p>
+							<p class="wen6">（三）法律、法规和规章规定的其他条件。</p>
+							<p class="wen6">第八条  省级人民政府文化和旅游主管部门可以结合本地区实际，制定本行政区域内娱乐场所使用面积和消费者人均占有使用面积的最低标准。</p>
+							<p class="wen6">第九条  依法登记的娱乐场所申请从事娱乐场所经营活动，应当向所在地县级人民政府文化和旅游主管部门提出申请；依法登记的外商投资娱乐场所申请从事娱乐场所经营活动，应当向所在地省级人民政府文化和旅游主管部门提出申请，省级人民政府文化和旅游主管部门可以委托所在地县级以上文化和旅游主管部门进行实地检查。</p>
+							<p class="wen6">第十条  依法登记的娱乐场所申请从事娱乐场所经营活动前，可以向负责审批的文化和旅游主管部门提交咨询申请，文化和旅游主管部门应当提供行政指导。</p>
+							<p class="wen6">第十一条  依法登记的娱乐场所申请从事娱乐场所经营活动，应当提交以下文件：</p>
+							<p class="wen6">（一）申请书；</p>
+							<p class="wen6">（二）营业执照；</p>
+							<p class="wen6">（三）投资人、法定代表人、主要负责人的有效身份证件以及无《条例》第四条、第五条、第五十三条规定情况的书面声明；</p>
+							<p class="wen6">（四）房产权属证书，租赁场地经营的，还应当提交租赁合同或者租赁意向书；</p>
+							<p class="wen6">（五）经营场所地理位置图和场所内部结构平面图。</p>
+							<p class="wen6">有关法律、行政法规规定需要办理消防、卫生、环境保护等审批手续的，从其规定。</p>
+							<p class="wen6">第十二条  文化和旅游主管部门受理申请后，应当对设立场所的位置、周边环境、面积等进行实地检查。符合条件的，应当在设立场所、文化和旅游主管部门办公场所显著位置向社会公示10日，并依法组织听证。</p>
+							<p class="wen6">第十三条  文化和旅游主管部门应当对歌舞娱乐场所使用的歌曲点播系统和游艺娱乐场所使用的游戏游艺设备进行内容核查。</p>
+							<p class="wen6">第十四条  文化和旅游主管部门应当根据听证和文化产品内容核查结果作出行政许可决定。予以批准的，核发娱乐经营许可证；不予批准的，应当书面告知申请人并说明理由。</p>
+							<p class="wen6">　第十五条  娱乐场所改建、扩建营业场所或者变更场地的，变更投资人员以及娱乐经营许可证载明事项的，应当向原发证机关申请重新核发娱乐经营许可证。</p>
+							<p class="wen6">第十六条  歌舞娱乐场所新增、变更歌曲点播系统，游艺娱乐场所新增、变更游戏游艺设备的，应当符合本办法第七条第（一）项规定。</p>
+							<p class="wen6">第十七条  娱乐经营许可证有效期2年。娱乐经营许可证有效期届满30日前，娱乐场所经营者应当持许可证、营业执照副本以及营业情况报告到原发证机关申请换发许可证。原发证机关应当在有效期届满前做出是否准予延续的决定，逾期未做决定的，视为准予延续。</p>
+							<p class="wen6">第十八条  娱乐经营许可证有效期届满未延续的，由原发证机关向社会公告注销娱乐经营许可证，并函告公安机关、市场监督管理部门。</p>
+							<p class="wen6">第十九条  娱乐场所法定代表人或者主要负责人是维护本场所经营秩序的第一责任人，是本场所安全生产的第一责任人。</p>
+							<p class="wen6">第二十条  歌舞娱乐场所经营应当符合以下规定：</p>
+							<p class="wen6">（一）播放、表演的节目不得含有《条例》第十三条禁止内容；</p>
+							<p class="wen6">（二）不得将场所使用的歌曲点播系统连接至境外曲库。</p>
+							<p class="wen6">第二十一条  游艺娱乐场所经营应当符合以下规定：</p>
+							<p class="wen6">（一）不得设置未经文化和旅游主管部门内容核查的游戏游艺设备；</p>
+							<p class="wen6">（二）进行有奖经营活动的，奖品目录应当报所在地县级文化和旅游主管部门备案；</p>
+							<p class="wen6">（三）除国家法定节假日外，设置的电子游戏机不得向未成年人提供。</p>
+							<p class="wen6">第二十二条  娱乐场所不得为未经文化和旅游主管部门批准的营业性演出活动提供场地。</p>
+							<p class="wen6">娱乐场所招用外国人从事演出活动的，应当符合《营业性演出管理条例》及《营业性演出管理条例实施细则》的规定。</p>
+							<p class="wen6">第二十三条  娱乐场所应当建立文化产品内容自审和巡查制度，确定专人负责管理在场所内提供的文化产品和服务。巡查情况应当记入营业日志。</p>
+							<p class="wen6">消费者利用娱乐场所从事违法违规活动的，娱乐场所应当制止，制止无效的应当及时报告文化和旅游主管部门或者公安机关。</p>
+							<p class="wen6">第二十四条  娱乐场所应当在显著位置悬挂娱乐经营许可证、未成年人禁入或者限入标志，标志应当注明举报电话。</p>
+							<p class="wen6">第二十五条  娱乐场所应当配合文化和旅游主管部门的日常检查和技术监管措施。</p>
+							<p class="wen6">第二十六条  文化和旅游主管部门应当建立娱乐场所信用管理档案，记录被文化和旅游主管部门、公安机关、市场监督管理部门、消防救援机构、负有噪声污染防治监督管理职责的部门实施处罚的情况以及娱乐场所法定代表人、主要负责人、投资人等信息。</p>
+							<p class="wen6">第二十七条  文化和旅游主管部门应当定期组织文化和旅游主管部门工作人员、娱乐场所第一责任人和内容管理专职人员进行政策法规培训。</p>
+							<p class="wen6">第二十八条  违反《条例》规定，擅自从事娱乐场所经营活动的，由县级以上人民政府文化和旅游主管部门依照《条例》第四十一条采取责令关闭等方式予以取缔，有违法所得的，依照《中华人民共和国行政处罚法》第二十八条予以没收；符合严重失信主体情形的，依照有关规定予以认定并实施相应信用管理措施。</p>
+							<p class="wen6">第二十九条  歌舞娱乐场所违反本办法第二十条规定的，由县级以上人民政府文化和旅游主管部门依照《条例》第四十八条予以处罚。</p>
+							<p class="wen6">第三十条  游艺娱乐场所违反本办法第二十一条第（一）项、第（二）项规定的，由县级以上人民政府文化和旅游主管部门责令改正，并处5000元以上1万元以下的罚款；违反本办法第二十一条第（三）项规定的，由县级以上人民政府文化和旅游主管部门依照《条例》第四十八条予以处罚。</p>
+							<p class="wen6">第三十一条  娱乐场所违反本办法第二十二条第一款规定的，由县级以上人民政府文化和旅游主管部门责令改正，并处5000元以上1万元以下罚款。</p>
+							<p class="wen6">第三十二条  娱乐场所违反本办法第二十三条规定对违法违规行为未及时采取措施制止并依法报告的，由县级以上人民政府文化和旅游主管部门依照《条例》第五十条予以处罚。</p>
+							<p class="wen6">第三十三条  娱乐场所违反本办法第二十四条规定的，由县级以上人民政府文化和旅游主管部门责令改正，予以警告。</p>
+							<p class="wen6">第三十四条  娱乐场所违反本办法第二十五条规定的，由县级以上人民政府文化和旅游主管部门予以警告，并处5000元以上1万元以下罚款。</p>
+							<p class="wen6">第三十五条  本办法自2013年3月11日起施行。</p>
+						</div>
+						<div class="wenzi4">
+							<p class="laiyuan">来源：文化和旅游部官网</p>
+							<div class="xiaoguan">
+								<p>相关文档：</p>
+								<p>相关附件：</p>
+							</div>
+						</div>
+					</div>
+				</div>		
+			</div>			
+		</div>	
+		<div class="BottomBack">
+			<div class="BottomBackz">
+				<div class="BottomBack1 center">
+					<div class="JiGuang"><img src="图片/02020jdz_footer00.png"></div>
+					<div class="BottomBack2">
+						<p class="BottomBack3"><span class="one">网站地图</span><span class="one sc">加入收藏</span><span class="one">设为首页</span></p>
+						<p class="BottomBack4"><span class="two">主办单位：景德镇市文化广电新闻出版旅游局   景德镇市文化广电新闻出版旅游局</span><span class="two">景德镇市文物局</span><span class="two">地址：</span><span class="two">景德镇市昌南大道98号</span><span class="two">联系电话：</span><span class="two"> 0798-8224728</span></p>
+						<p class="BottomBack5"><span class="two">ICP备案号：赣ICP备18002314号</span><span class="two">政府网站标识码:3602000029</span><span class="three">赣公网安备：36020002000397</span></p>
+					</div>
+					<div class="zhengfu"><img src="./图片/0jiucuo0.png" ></div>
+					<div class="gongan"><img src="./图片/02020jdz_footer20.png" ></div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

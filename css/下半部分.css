@@ -1,0 +1,353 @@
+body{
+	background-color: #eff7ff;
+}
+.textCenter{
+	background-color: #ffffff;
+	padding: 20px;
+}
+.textTopCenter{
+	width: 800px;
+}
+.textTopCenter a{
+	text-decoration: none;
+}
+.textTopCenter span{
+	width: 108px;
+	padding: 14px;
+	display: block;
+	margin-bottom: -7px;
+}
+.file{
+	color: #226EBc;
+	font-size: 20px;
+	font-family: "微软雅黑";
+	height: 46px;
+	font-weight: bold;
+}
+.textTop li::marker{
+	font-size: 12px;
+	color: gainsboro;
+}
+.textTop li{
+	width: 592px;
+	margin-top: 14px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	list-style: disc;
+	list-style-position: inside;
+}
+.textTop a:hover{
+	color: red;
+}
+.textTop a{
+	font-size: 16px;
+	color: #555555;
+	font-family: "微软雅黑";
+}
+.textTop .date li{
+	width: 45px;
+	height: 36px;
+	font-size: 16px;
+	color: #999999;
+	font-family: "微软雅黑";
+	list-style: none;
+	margin-top: -2px;
+	margin-right: 39px;
+}
+.textTop .date ul{
+	float: right;
+	margin-top: -155px;
+}
+.picture{
+	margin-top: 25px;
+	overflow: hidden;
+	margin-bottom: 25px;
+	width: 800px;
+}
+.picture img{
+	width: 61px;
+	height: 61px;
+	margin-left: 23px;
+	margin-right: 23px;
+}
+.picture p{
+	width: 107px;
+	height: 98px;
+	text-align: center;
+	float: left;
+}
+.picture a{
+	text-decoration: none;
+	color: #333333;
+}
+.picture a:hover{
+	color: red;
+}
+.textBottonCenter{
+	width: 800px;
+}
+.textBottonCenter a{
+	text-decoration: none;
+}
+.file2{
+	color: #226EBc;
+	font-size: 20px;
+	font-family: "微软雅黑";
+	height: 46px;
+	font-weight: bold;
+}
+.textBottonCenter span{
+	width: 108px;
+	padding: 14px;
+	display: block;
+	margin-bottom: -7px;
+}
+.textBotton li{
+	width: 592px;
+	margin-top: 14px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	list-style: disc;
+	list-style-position: inside;
+}
+.textBotton li::marker{
+	font-size: 12px;
+	color: gainsboro;
+}
+.textBotton a{
+	font-size: 16px;
+	color: #555555;
+	font-family: "微软雅黑";
+}
+.textBotton .date2 li{
+	width: 45px;
+	height: 36px;
+	font-size: 16px;
+	color: #999999;
+	font-family: "微软雅黑";
+	list-style: none;
+	margin-top: -2px;
+	margin-right: 39px;
+}
+.textBotton .date2 ul{
+	float: right;
+	margin-top: -155px;
+}
+.textBotton a:hover{
+	color: red;
+}
+.leftTextCenter{
+	width: 380px;
+	float: right;
+	margin-right: -479px;
+	margin-top: -610px;
+}
+.leftTopText{
+	background-color: #ffffff;
+	border: 0px solid white;
+}
+.leftTopText p{
+	width: 112px;
+	height: 44px;
+	background-color: #226EBc;
+	text-align: center;
+	line-height: 44px;
+	margin-top: 20px;
+}
+.notice{
+	color: #ffffff;
+	font-size: 18px;
+	font-family: "微软雅黑";
+}
+.leftTopText a{
+	text-decoration: none;
+}
+.leftTop li{
+	width: 342px;
+	margin-top: 12px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	list-style-position: inside;
+}
+.leftTop li::marker{
+	font-size: 12px;
+	color: gainsboro;
+}
+.leftTop a{
+	color: #555555;
+	font-size: 16px;
+	font-family: "微软雅黑";
+}
+.leftTop ul{
+	padding: 10px;
+	margin-left: 10px;
+}
+.leftTop a:hover{
+	color: red;
+}
+.zhenwuLogo img{
+	width: 381px;
+	height: 93px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+.leftBottonText{
+	border: 0px;
+}
+.leftBottonText a{
+	text-decoration: none;
+}
+.leftBottonText p{
+	width: 112px;
+	height: 44px;
+	background-color: #226EBc;
+	text-align: center;
+	line-height: 44px;
+	margin-top: 20px;
+}
+.respond{
+	color: #ffffff;
+	font-size: 18px;
+	font-family: "微软雅黑";
+}
+.leftBotton li{
+	width: 342px;
+	margin-top: 12px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	list-style-position: inside;
+}
+.leftBotton a{
+	color: #555555;
+	font-size: 16px;
+	font-family: "微软雅黑";
+}
+.leftBotton li::marker{
+	font-size: 12px;
+	color: gainsboro;
+}
+.leftBotton ul{
+	padding: 10px;
+	margin-left: 10px;
+}
+.leftBotton a:hover{
+	color: red;
+}
+.picture2{
+	overflow: hidden;
+	margin-left: 14px;
+}
+.picture2 p{
+	width: 106px;
+	height: 84px;
+	float: left;
+	margin: 0px 4px 10px;
+}
+.picture2 a{
+	color: #ffffff;
+}
+.picture2 a:hover{
+	font-weight: bold;
+}
+.picture2 .letter{
+	background-color: #226EBc;
+}
+.picture2 .conplaint{
+	background-color: #22bc97;
+}
+.picture2 .collect{
+	background-color: #ea584b;
+}
+.picture2 .letter img{
+	margin-top: 20px;
+	width: 30px;
+	height: 23px;
+	margin-bottom: -15px;
+}
+.picture2 .conplaint img{
+	margin-top: 20px;
+	margin-bottom: -23px;
+}
+.picture2 .collect img{
+	margin-bottom: -28px;
+}
+.menuCenter{
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+.menuCenter select{
+	width: 280px;
+	height: 30px;
+	background-color: #ffffff;
+	padding-left: 20px;
+	padding-right: 30px;
+}
+.menu1{
+	color: #666666;
+	font-size: 14px;
+	font-family: "微软雅黑";
+	border-radius: 10px;
+}
+.menu2{
+	color: #666666;
+	margin-left: 20px;
+	margin-right: 20px;
+	font-size: 14px;
+	font-family: "微软雅黑";
+	border-radius: 10px;
+}
+.menu3{
+	color: #666666;
+	margin-right: 20px;
+	font-size: 14px;
+	font-family: "微软雅黑";
+	border-radius: 10px;
+}
+.menu4{
+	color: #666666;
+	font-size: 14px;
+	font-family: "微软雅黑";
+	border-radius: 10px;
+}
+/* 底部logo部分样式 */
+.LogoCenter{
+	width: 100%;
+	background-color: #226EBc;
+}
+.logoBack{
+	margin-top: 20px;
+	padding-top: 30px;
+	padding-bottom: 20px;
+	position: relative;
+}
+.logoleft{
+	position: absolute;
+	margin-left: 170px;
+}
+.logoText{
+	text-align: center;
+	font-size: 14px;
+	color: #8eacd6;
+}
+.logoText p{
+	margin-top: 5px;
+}
+.logoText .p {
+	color: #ffffff;
+}
+.logoText a{
+	text-decoration: none;
+	color: #ffffff;
+}
+.logoText a:hover{
+	color: red;
+}
+.logoRight{
+	position: absolute;
+	margin-top: -60px;
+	right: 100px;
+}

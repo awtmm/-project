@@ -1,0 +1,513 @@
+.onepart-1{
+	width: 1644px;
+	height: 36px;
+	font-size: 12px;
+	overflow: hidden;
+	
+}
+.onepart-1-left{
+	float: left;
+}
+.onepart-1-left p a{
+	display: block;
+	text-decoration: none;
+	margin-left: 200px;
+	width: 98px;
+	height: 36px;
+	text-align: center;
+	color: #FFFFFF;
+	font: 14px / 36px "微软雅黑";
+}
+.onepart-1-left p a:hover{
+       text-decoration: underline #FFFFFF; 
+}
+.onepart-1-right{
+	width: 417px;
+	height: 36px;
+	margin-right: 220px;
+	float: right;
+}
+.onepart-1-right p:first-child{
+	width: 114px;
+	height: 36px;
+	margin: 0 4px;
+	color: #FFFFFF;
+}
+.onepart-1-right p:nth-child(2){
+	width: 65px;
+	height: 36px;
+	margin: 0 4px;
+	color: #FFFFFF;
+	margin-top: -36px;
+	margin-left: 130px;
+}
+.onepart-1-right p:nth-child(3){
+	width: 80px;
+	height: 36px;
+	margin: 0 4px;
+	color: #FFFFFF;
+	margin-top: -36px;
+	margin-left: 200px;
+}
+.onepart-1-right p:nth-child(4){
+	width: 80px;
+	height: 36px;
+	margin: 0 4px;
+	color: #FFFFFF;
+	margin-top: -36px;
+	margin-left: 290px;
+}
+.onepart-1-right p:last-child{
+	width: 80px;
+	height: 36px;
+	margin: 0 4px;
+	color: #FFFFFF;
+	margin-top: -36px;
+	margin-left: 350px;
+}
+.onepart-1-right p a{
+	display: block;
+	color: #FFFFFF;
+	font:14px/36px "微软雅黑";
+	text-decoration: none;
+	cursor: pointer;
+	border: 0;
+}
+.onepart-1-right p a:hover{
+       text-decoration: underline #FFFFFF; 
+}
+
+.onepart-2{
+	width: 1200px;
+	height: 130px;
+	margin: 0 auto;
+	background-image: url('../html/images/7.png');
+	background-repeat: no-repeat;
+	background-position: left;
+	overflow: hidden;
+}
+.onepart-2-left{
+	float: left;
+}
+.onepart-2-left p{
+	height: 96px;
+	margin-top: 17px;
+	font: bold 44px / 96px "微软雅黑";
+	color: #ffffff;
+	padding-left: 110px;
+}
+.onepart-2-right{
+	float: left;
+	width: 415px;
+	height: 42px;
+	display: block;
+	margin-top: 44px;
+	margin-left: 15px;
+	background-image: url('../html/images/8.png');
+	background-repeat: no-repeat;
+}
+.onepart-2-right p{
+	width: 330px;
+	height: 42px;
+	outline: none;
+	border: none;
+	font: 14px / 42px "微软雅黑";
+	padding-left: 20px;
+	background: none;
+}
+.anjian{
+	border: none;
+}
+.onepart-3{
+	width: 2000px;
+	height: 54px;
+	margin-left: -189px;
+	background-color: #226ebc;
+	font-size: 12px;
+}
+
+.onepart-3-text1 {
+	display: inline-block;
+	width: 200px;
+	height: 54px;
+	font: 18px / 54px "微软雅黑";
+	margin-left: 397px;
+	text-align: center;
+	background-image: url('../html/images/9.png');
+	background-repeat: no-repeat;
+	float: left;
+}
+.onepart-3-text1-1 span{
+	display: inline-block;
+	width: 108px;
+	height: 40px;
+	text-align: right;
+	background-image: url('../html/images/10.png');
+	background-repeat: no-repeat;
+	background-position: 0px 15px;
+	padding-left:0px 0px 0px 40px;
+}
+.onepart-3-text1 a{
+	display: block;
+	font: 18px / 54px "微软雅黑";
+	color: #FFFFFF;
+	padding-left:0px 0px 0px 40px ;
+	text-decoration: none;
+	letter-spacing: 20px;
+}
+.onepart-3-text1:hover{
+	background-color: #0f5297;
+}
+.onepart-3-text2{
+	float: left;
+	display: inline-block;
+	width: 200px;
+	height: 54px;
+	font: 18px / 54px "微软雅黑";
+	text-align: center;
+	background-image: url('../html/images/9.png');
+	background-repeat: no-repeat;
+}
+.onepart-3-text2-1 a{
+	display: block;
+	font: 18px / 54px "微软雅黑";
+	color: #FFFFFF;
+	padding-left:0px 0px 0px 40px ;
+	text-decoration: none;
+}
+.onepart-3-text2-1 span{
+	display: inline-block;
+	width: 115px;
+	height: 40px;
+	text-align: right;
+	background-image: url('../html/images/12.png');
+	background-repeat: no-repeat;
+	background-position: 0px 15px;
+	padding-left:0px 0px 0px 40px;
+}
+.onepart-3-text2:hover{
+	background-color: #0f5297;
+}
+.onepart-3-text3{
+	float: left;
+	display: inline-block;
+	width: 200px;
+	height: 54px;
+	font: 18px / 54px "微软雅黑";
+	text-align: center;
+	background-image: url('../html/images9.png');
+	background-repeat: no-repeat;
+}
+.onepart-3-text3-1 a{
+	display: block;
+	font: 18px / 54px "微软雅黑";
+	color: #FFFFFF;
+	padding-left:0px 0px 0px 40px ;
+	text-decoration: none;
+}
+.onepart-3-text3-1 span{
+	display: inline-block;
+	width: 112px;
+	height: 40px;
+	text-align: right;
+	background-image: url('../html/images/10.png');
+	background-repeat: no-repeat;
+	background-position: 0px 15px;
+	padding-left:0px 0px 0px 40px;
+}
+.onepart-3-text3:hover{
+	background-color: #0f5297;
+}
+.onepart-3-text4{
+	float: left;
+	display: inline-block;
+	width: 200px;
+	height: 54px;
+	font: 18px / 54px "微软雅黑";
+	text-align: center;
+	background-image: url('../html/images/9.png');
+	background-repeat: no-repeat;
+}
+.onepart-3-text4-1 a{
+	display: block;
+	font: 18px / 54px "微软雅黑";
+	color: #FFFFFF;
+	padding-left:0px 0px 0px 40px ;
+	text-decoration: none;
+}
+.onepart-3-text4-1 span{
+	display: inline-block;
+	width: 112px;
+	height: 40px;
+	text-align: right;
+	background-image: url('../html/images/11.png');
+	background-repeat: no-repeat;
+	background-position: 0px 15px;
+	padding-left:0px 0px 0px 40px;
+}
+.onepart-3-text4:hover{
+	background-color: #0f5297;
+}
+.onepart-3-text5{
+	float: left;
+	display: inline-block;
+	width: 200px;
+	height: 54px;
+	font: 18px / 54px "微软雅黑";
+	text-align: center;
+	background-image: url('../html/images/9.png');
+	background-repeat: no-repeat;
+}
+.onepart-3-text5-1 a{
+	display: block;
+	font: 18px / 54px "微软雅黑";
+	color: #FFFFFF;
+	padding-left:0px 0px 0px 40px ;
+	text-decoration: none;
+	
+}
+.onepart-3-text5-1 span{
+	display: inline-block;
+	width: 112px;
+	height: 40px;
+	text-align: right;
+	background-image: url('../html/images/14.png');
+	background-repeat: no-repeat;
+	background-position: 0px 15px;
+	padding-left:0px 0px 0px 40px;
+}
+.onepart-3-text5:hover{
+	background-color: #0f5297;
+}
+.onepart-3-text6{
+	float: left;
+	display: inline-block;
+	width: 200px;
+	height: 54px;
+	font: 18px / 54px "微软雅黑";
+	text-align: center;
+	background-image: url('../html/images/9.png');
+	background-repeat: no-repeat;
+}
+.onepart-3-text6-1 a{
+	display: block;
+	font: 18px / 54px "微软雅黑";
+	color: #FFFFFF;
+	padding-left:0px 0px 0px 40px ;
+	text-decoration: none;
+	
+}
+.onepart-3-text6-1 span{
+	display: inline-block;
+	width: 112px;
+	height: 40px;
+	text-align: right;
+	background-image: url('../html/images/15.png');
+	background-repeat: no-repeat;
+	background-position: 0px 15px;
+	padding-left:0px 0px 0px 40px;
+}
+.onepart-3-text6:hover{
+	background-color: #0f5297;
+}
+.second{
+	width: 1225px;
+	height: 1150px;
+	background-color: #FFFFFF;
+	border: 1px solid #ffffff;
+	overflow: hidden;
+}
+.second-top{
+	width: 1190px;
+	height: 47px;
+	padding-top: 10px;
+	color: #666666;
+	border-bottom: 1px solid #e8e8e8;
+	padding-left: 26px;
+	margin-left: 10px;
+	font: 14px/36px "微软雅黑";
+	background-image: url('../html/images/24.png');
+	background-repeat: no-repeat;
+	background-position: left 23px;
+}
+.second-top span{
+	display: inline-block;
+	margin-top: 10px;
+}
+.second-top span a{
+	display: block;
+	text-decoration: none;
+	color: #666666;
+}
+.second-top span a:hover{
+	color: red;
+}
+.second-left{
+	float: left;
+}
+.second-left p:first-child{
+	width: 242px;
+	height: 52px;
+	background: #004a98;
+	display: block;
+	font: 18px/50px "微软雅黑";
+	color: #FFFFFF;
+	margin-top: 5px;
+	text-align: center;
+	margin: 20px;
+}
+.second-left p:nth-child(2) a{
+	font: 16px/26px "微软雅黑";
+	color: #333333;
+	padding: 7px 5px;
+	display: block;
+	width: 230px;
+	height: 30px;
+	margin-left: 20px;
+	margin-top: -20px;
+	text-decoration: none;
+	background-color: red;
+	text-align: center;
+	background: #f8f8f8;
+}
+.second-left p:nth-child(3) a{
+	font: 16px/26px "微软雅黑";
+	color: #333333;
+	padding: 7px 5px;
+	display: block;
+	width: 230px;
+	height: 30px;
+	margin-left: 20px;
+	margin-top: 0px;
+	text-decoration: none;
+	background-color: red;
+	text-align: center;
+	background: #f8f8f8;
+}
+.second-left p:last-child a{
+	font: 16px/26px "微软雅黑";
+	color: #333333;
+	padding: 7px 5px;
+	display: block;
+	width: 230px;
+	height: 30px;
+	margin-left: 20px;
+	margin-top: 0px;
+	text-decoration: none;
+	background-color: red;
+	text-align: center;
+	background: #f8f8f8;
+}
+.second-left p a:hover{
+	color:#004a98 ;
+}
+
+/*右半部分*/
+.second-right{
+	float: left;
+	width: 900px;
+	height: 1150px;
+	padding-left: 14px;
+	margin-bottom: 50px;
+}
+.second-right ul li span{
+	font:16px/46px "微软雅黑";
+	float: right;
+	color: #999999
+}
+.second-right ul{
+	display: inline;
+	width: 900px;
+	height: 47px;
+	padding-left: 14px;
+	border-bottom: 1px solid #e8e8e8;
+	list-style: none;
+}
+.second-right ul li a{
+	display: block;
+	width: 900px;
+	height: 47px;
+	padding-left: 14px;
+	border-bottom: 1px solid #e8e8e8;
+	background-image: url('../html/images16.png');
+	background-repeat: no-repeat;
+	background-position: left;
+	font:16px/46px "微软雅黑";
+	color: #555555;
+	text-decoration: none;
+}
+.second-right ul li a:hover{
+	color: red;
+	font-size: 18px;
+}
+.second-bottom{
+	  width: 900px;
+	  height: 40px;
+	  text-align: center;
+}
+.second-bottom span{
+	display: inline-block;
+	text-align: center;
+	font-size: 16px;
+	margin-top: 15px;
+	font: 16px/40px "微软雅黑";
+	padding: 0;
+	color: #333;
+	word-spacing: 13px;
+}
+.second-bottom span a{
+	color: #333;
+	font: 16px/40px "微软雅黑";
+	text-decoration: none;
+}
+.foot{
+	width: 1897px;
+	height: 200px;
+	background-color: #226ebc;
+	margin-top: 40px;
+	padding: 30px 0 0 0;
+	
+}
+.foot-top{
+	width: 1000px;
+	height: 28px;
+	margin-left: 350px;
+	margin-top: 30px;
+	margin-bottom: 30px;
+	text-align: center;
+}
+.foot-top span{
+	padding-left: 7px;
+	font: 14px/28px "微软雅黑";
+	color: #ffffff;
+}
+.foot-top span a{
+	padding-right: 4px;
+	font: 14px/28px "微软雅黑";
+	color: #ffffff;
+	text-decoration: none;
+}
+.foot-top a:hover{
+	color: red;
+}
+.foot-end{
+	background-image: url('../html/images/27.png');
+	background-repeat: no-repeat;
+	background-position: 1350px -3px;
+	margin-bottom: 20px;
+}
+.foot-end p{
+	width: 1200px;
+	height: 80px;
+	text-align: center;
+	margin-left: 250px;
+	background-image: url('../html/images/26.png');
+	background-repeat: no-repeat;
+	background-position: 150px -3px;
+}
+.foot-end p span{
+	padding: 0 4px;
+    font: 14px/28px "微软雅黑";
+	color: #8eacd6;
+}
+

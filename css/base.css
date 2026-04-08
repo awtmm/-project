@@ -1,0 +1,31 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+.contercenter{
+	width: 100%px;
+	height: 1650px;
+	margin: 0 auto;
+	background-image: url("../html/images/0.png");
+	color: #333;
+}
+.conter{
+	width: 1200px;
+	margin: 0 auto;
+}
+.centercenter{
+	width: 1200px;
+	margin: 0 auto;
+}
+/*<div class="carousel">
+        <div class="carousel-images">
+            <img src="images/1.png" alt="Image 1" class="active">
+            <img src="images/2.jpg" alt="Image 2">
+            <img src="images/3.jpg" alt="Image 3">
+			<img src="images/4.jpg" alt="Image 4">
+			<img src="images/5.jpg" alt="image 5" >
+        </div>
+        <button class="prev" onclick="prevImage()">❮</button>
+        <button class="next" onclick="nextImage()">❯</button>
+    </div>
+    <script src="1.js"></script>*/

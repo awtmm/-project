@@ -1,0 +1,701 @@
+@charset "utf-8";
+
+html,
+body,
+div,
+dl,
+dt,
+dd,
+ul,
+ol,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+form,
+fieldset,
+input,
+textarea,
+p,
+blockquote,
+th,
+td,
+a {
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+html {
+  display: inline-block;
+  width: 100%;
+}
+img {
+  border: none;
+}
+a {
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+}
+strong {
+  font-weight: bold;
+}
+ul,
+ol,
+li,
+dt,
+dd {
+  list-style: none;
+}
+em,
+i {
+  font-style: normal;
+}
+.dis-in-b {
+  display: inline-block;
+}
+.fl {
+  float: left;
+}
+.fr {
+  float: right;
+}
+.clear {
+  clear: both;
+}
+.clearfix {
+  zoom: 1;
+}
+.clearfix:after {
+  content: '.';
+  display: block;
+  height: 0;
+  clear: both;
+  visibility: hidden;
+}
+
+@media only screen and (min-width: 801px), only screen and (min-device-width: 801px) {
+  .menu-more {
+    display: none;
+  }
+}
+@media only screen and (max-width: 800px), only screen and (max-device-width: 800px) {
+  .app-dis-none {
+    display: none !important;
+  }
+  .top {
+    display: none;
+  }
+  .search {
+    display: none;
+  }
+  .wrapper {
+    width: 100% !important;
+  }
+  .logo {
+    height: 8.666666rem;
+    margin-top: 0;
+    font: bold 2.933333rem/8.666666rem "微软雅黑";
+    padding-left: 6.466666rem;
+    background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAdQgGy5ydeQLL%2B5ODxdf9GA%3D%3D/02020jdz_logo0.png) 1.333333rem center no-repeat;
+    background-size: 4.666666rem auto;
+  }
+  .header {
+    height: 8.666666rem;
+  }
+  .menu a {
+    display: inline-block;
+    width: 15.8rem;
+    font: 1rem/3.6rem "微软雅黑";
+    background: none !important;
+  }
+  .menu a span {
+        font: 2.4rem/7.2rem "微软雅黑";
+    padding-left: 3rem;
+    display: block;
+    background-size: auto 2.5rem !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-left: 0.8rem;
+  }
+  .menu-more {
+    display: none;
+    float: right;
+    margin-right: 1.333333rem;
+  }
+  .menu-more img {
+    height: 4rem;
+    margin-top: 2.333333rem;
+  }
+  .menu-more .close {
+    display: none;
+  }
+  
+  .fy-left {
+    width: 46rem;
+    margin-bottom: 2rem;
+  }
+  .fymenu dt {
+    display: none;
+    height: 6.666666rem;
+    font: 2.4rem/6.666666rem "微软雅黑";
+  }
+  .fymenu dt {
+    width: 46rem;
+    font: 2.4rem/6.666666rem "微软雅黑";
+  }
+  .fymenu dt.cur a,
+  .fymenu dt a:hover {
+    font: 2.4rem/6.666666rem "微软雅黑";
+  }
+  .fymenu dd p {
+    display: inline-block !important;
+    float: left;
+    margin: 0.42rem;
+    padding: 1rem;
+    border: 1px solid #e8e8e8;
+  }
+  .fymenu dd p a {
+    font: 2.133333rem/3.333333rem "微软雅黑";
+    display: block;
+  }
+  .fy-right {
+    width: 100% !important;
+  }
+  .gl-cont {
+    padding: 1.666666rem;
+  }
+  .mt10 {
+    margin-top: 0.666666rem;
+  }
+  ul.comlist1 {
+    margin-left: 0;
+  }
+  ul.comlist1 li {
+    background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAVvGCbk6sUquJ6KW49j%2BIYA%3D%3D/02020jdz_comlist0.png) left center no-repeat;
+    padding-left: 0.933333rem;
+  }
+  ul.comlist1 li a {
+    font: 2.133333rem/4.8rem "微软雅黑";
+    padding-right: 2rem;
+    display: block;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  ul.comlist1 li span {
+    font: 1.833333rem/4.8rem "微软雅黑";
+  }
+  ul.comlist2 li a {
+    font: 2.133333rem/4.8rem "微软雅黑";
+    display: block;
+    padding-right: 2rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  ul.comlist2 li span {
+    font: 1.833333rem/4.8rem "微软雅黑";
+  }
+  .tab-more a {
+    font: bold 3.2rem/5.6rem "微软雅黑";
+  }
+  .page {
+    display: inline-block;
+    padding: 1.333333rem 0px;
+    height: auto;
+  }
+  .links dl {
+    margin-left: 2rem;
+    margin-bottom: 2rem;
+  }
+  .footer {
+    height: auto;
+    background-color: #226ebc;
+    margin-top: 20px;
+    padding: 30px 0 0 0;
+  }
+  .footer .foot1 {
+    display: none;
+  }
+  .footer .foot2 {
+    display: none;
+  }
+  .gdtlist {
+    display: none;
+  }
+  .list-tab1,
+  .index-tab4,
+  .index-tab5 {
+    margin-right: 0;
+    width: 92%;
+    padding: 1.333333rem 4%;
+    margin-top: 0;
+  }
+  .comtit a {
+    font: 2.6rem/4.333333rem "微软雅黑";
+    color: #666666;
+    padding: 0 1.033333rem;
+    margin-right: 5px;
+  }
+  .jdt-tab {
+    display: block;
+    width: auto;
+    float: none;
+    padding: 1.333333rem;
+    margin: 0;
+  }
+  .jdt-tab img {
+    width: 100%;
+    height: 29rem;
+  }
+  #swiper1 .swiper-slide p {
+    font: 2rem/5.333333rem "微软雅黑";
+    height: 5.333333rem;
+    padding-left: 2%;
+    color: #FFFFFF;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-right: 66px;
+  }
+  #swiper2 img {
+    width: 100%;
+  }
+  .index-zkzn-clj a {
+    margin: 0 0 2rem 0;
+    width: 25%;
+    padding-top: 9rem;
+    font: 2.133333rem/2.933333rem "微软雅黑";
+    text-align: center;
+    color: #333333;
+    background-size: 8rem 8rem !important ;
+  }
+  .tab-more3 {
+    top: -1.333333rem;
+    right: 0.666666rem;
+  }
+  .jdt2-tab {
+    padding: 1.333333rem;
+  }
+  .index-tab5 {
+    background-color: #FFFFFF;
+    margin-top: 1.333333rem;
+  }
+  .gsgg-ul {
+    padding: 1.333333rem 0;
+  }
+  .pica img {
+    width: 100%;
+  }
+  .hygq-clj {
+    margin-left: 0;
+  }
+  .hygq-clj a {
+    width: 31.33%;
+    margin: 0 1%;
+    font: 2.133333rem/2.866666rem "微软雅黑";
+    padding-top: 5.6rem;
+    height: 3.4rem;
+    background-size: 3rem auto !important;
+  }
+  .index-gsgg {
+    font: 2.4rem/5.333333rem "微软雅黑";
+  }
+  
+  .links {
+    margin-bottom: 2.666666rem;
+    margin-top: 2.666666rem;
+  }
+  .links dl {
+    margin-right: 3.466666rem;
+    width: 37.333333rem;
+    height: 4rem;
+    float: none;
+    margin: 2rem auto !important;
+    display: block;
+  }
+  .links dl.mr0 {
+    margin-right: 0;
+  }
+  .links dt {
+    border-radius: 0.8rem;
+    padding: 0 4rem 0 2.666666rem;
+    width: 30.666666rem;
+    height: 4rem;
+    background: #fff url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHAo3zPnRPCCt0KsgOgrWbz%2BQ%3D%3D/02020jdz_link0.png") no-repeat 34.4rem center;
+    font: 1.866666rem/4rem "微软雅黑";
+  }
+  .links dt.active {
+    background: #fff url("../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd_cdoau3RC7ESoPnntxyIHA5RV3ZVo_E8elr%2BuAPuuKPA%3D%3D/02020jdz_linkcur0.png") no-repeat 34.4rem center;
+  }
+  .links dd {
+    bottom: 4rem;
+    width: 37.066666rem;
+  }
+  .links dd li {
+    padding: 0 1.333333rem 0 2.666666rem;
+    width: 24.533333rem;
+    height: 4rem;
+    font: 1.866666rem/4rem "微软雅黑";
+  }
+  .footer {
+    margin-top: 2.666666rem;
+    padding: 30px 0 30px 0 ;
+  }
+  .foot-clj a,
+  .foot-clj span {
+    font: 1.866666rem/3.733333rem "微软雅黑";
+  }
+  .foot-p span {
+    font: 1.866666rem/3.733333rem "微软雅黑";
+  }
+  .swiper-button-next {
+    display: none;
+  }
+  .swiper-button-next {
+    display: none;
+  }
+  .swiper-button-prev {
+    display: none;
+  }
+  .xl-fhdb {
+    display: none !important;
+  }
+  .fx {
+    display: none ;
+  }
+  
+  .biaodan {
+    margin: 0;
+  }
+  .biaodan .mk span {
+    text-align: left;
+  }
+  .biaodan .mk .nr {
+    line-height: 32px;
+  }
+  .biaodan .mk textarea {
+    width: 40rem;
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .biaodan .mk i {
+    float: left;
+  }
+  .biaodan .mk input {
+    width: 42rem;
+    font: 1.866666rem/4.266666rem "微软雅黑";
+    height: 4.266666rem;
+  }
+  .biaodan .mk.long input {
+    width: 42rem;
+  }
+  .biaodan .mk span {
+    width: 14.666666rem;
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .mbx {
+    padding-top: 1.333333rem;
+    color: #666666;
+    height: auto;
+    padding-left: 3.466666rem;
+    margin-left: 1.333333rem;
+    font: 1.866666rem/4.8rem "微软雅黑";
+    background: url(../ZTvK%2B7lVCuk9LMPjYCz8fNqZSnjAMpre%2BuoPrM_7gd%2Be3Q_pWBv_EbuljzS3xQnFuE5hffFx0uMF46M6ipfqPA%3D%3D/02020jdz1_mbx0.png) 0.533333rem 2.333333rem no-repeat;
+    background-size: auto 3rem;
+  }
+  .mbx a,
+  .mbx span {
+    font: 1.866666rem/4.8rem "微软雅黑";
+  }
+  .com-tit2 span {
+    float: left;
+    font: bold 2.4rem/5.066666rem "微软雅黑";
+    padding: 0 1.866666rem;
+  }
+  .com-tit2 .wyzx {
+    font: 2.133333rem/5.066666rem "微软雅黑";
+    padding-left: 3.466666rem;
+    margin-right: 1.333333rem;
+    background-size: auto 45%;
+  }
+  .biaodan .mk strong {
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .biaodan .mk input.isgk {
+    width: 2.133333rem;
+    height: 2.133333rem;
+    margin: 0.933333rem 1.333333rem;
+  }
+  .biaodan .mk input.hffs {
+    width: 2.133333rem;
+    height: 2.133333rem;
+    margin: 0.933333rem 1.333333rem;
+  }
+  .biaodan .xtxx {
+    margin-top: 1.333333rem;
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .biaodan input.tj {
+    width: 20.666666rem;
+    font: 2.133333rem/6.133333rem "微软雅黑";
+    border-radius: 0.533333rem;
+    margin: 4rem;
+  }
+  .hdjl-table {
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+  }
+  .mb-hdjl {
+    width: 120rem;
+  }
+  .mb-hdjl::-webkit-scrollbar {
+    background: none;
+  }
+  .mb-hdjl::-webkit-scrollbar-thumb {
+    background: rgba(71, 145, 242, 0.5);
+    border-radius: 5px;
+  }
+  
+  .hdjl-table th {
+    font: 2.4rem/5.333333rem "微软雅黑";
+  }
+  .hdjl-table th.th1 {
+    width: 21.333333rem;
+  }
+  .hdjl-table th.th2 {
+    width: 3.6rem;
+  }
+  .hdjl-table th.th3 {
+    width: 10.666666rem;
+  }
+  .hdjl-table th.th4 {
+    width: 14.666666rem;
+  }
+  .hdjl-table th.th5 {
+    width: 15.733333rem;
+  }
+  .hdjl-table th.th6 {
+    width: 15.733333rem;
+  }
+  .hdjl-table td {
+    font: 2.133333rem/6.4rem "微软雅黑";
+  }
+  .hdjl-table td a {
+    font: 2.133333rem/6.4rem "微软雅黑";
+  }
+  .mb-hytab {
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+  }
+  
+  .hfnr {
+    width: 128rem;
+  }
+  .hfnr .hf-tit {
+    width: 21.333333rem;
+  }
+  .hfnr .hf-tit strong {
+    font: 2.133333rem/5.866666rem "微软雅黑";
+  }
+  .hfnr td {
+    font: 2.133333rem/3.2rem "微软雅黑";
+  }
+  .hfnr td.a1 {
+    width: 10.266666rem;
+    padding: 1.333333rem 1.333333rem;
+  }
+  .hfnr td.a2 {
+    width: 3.866666rem;
+    padding: 1.333333rem 2rem;
+  }
+  .hfnr td.tt {
+    padding: 1.333333rem 0;
+    width: 1.333333rem;
+  }
+  .hfnr td.ts {
+    font: 1.866666rem/2.4rem "微软雅黑";
+    padding: 0 1.066666rem;
+  }
+  .xl h4 {
+    font: bold 3.733333rem/5.333333rem "微软雅黑";
+  }
+  .xl h6 {
+    font: bold 2.666666rem/5.333333rem "微软雅黑";
+  }
+  .xl .jcxx {
+    margin-top: 2.666666rem;
+  }
+  .xl .jcxx span {
+    font: 2.133333rem/4.8rem "微软雅黑";
+    margin-right: 4rem;
+  }
+  .xl .jcxx .fx {
+    margin-top: 1.333333rem;
+  }
+  .xl .content {
+    padding: 1.333333rem;
+    font: 2.133333rem/4.8rem "微软雅黑";
+  }
+  .xl .content p {
+    font: 2.133333rem/4.8rem "微软雅黑";
+  }
+  .xl .content img {
+    margin: 1.333333rem auto;
+    height: auto !important;
+  }
+  .xl .content table {
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    width: 100% !important;
+    display: block;
+  }
+  .fj a {
+    font: 2.133333rem/4.8rem "微软雅黑";
+  }
+  .tjbd-tab {
+    margin-top: 2.666666rem;
+  }
+  .tjbd-tab span,
+  .tjbd-tab p {
+    font: 1.866666rem/4rem "微软雅黑";
+  }
+  .tjbd-clj {
+    padding: 0px 1.333333rem;
+    font: 2.133333rem/5.333333rem "微软雅黑";
+  }
+  .tjbd {
+    margin: 2rem 0;
+  }
+  .tjbd .mk {
+    margin-right: 2.666666rem;
+    margin-top: 1.333333rem;
+  }
+  .tjbd .mk i {
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .tjbd .mk span {
+    width: 14.666666rem;
+    font: 1.866666rem/4.266666rem "微软雅黑";
+    text-align: left;
+  }
+  .tjbd .mk strong {
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .tjbd .mk input {
+    width: 46rem;
+    height: 4.266666rem;
+    border: 1px solid #e8e8e8;
+    font: 2rem/4.26666rem "微软雅黑";
+  }
+  .tjbd .mk textarea {
+    width: 44rem;
+    height: 22rem;
+    padding: 1.333333rem;
+    font: 2rem/4.26666rem "微软雅黑";
+  }
+  .tjbd .mk .nr {
+    line-height: 2.333333rem;
+  }
+  .tjbd .mk .yzm {
+    width: 11.2rem;
+    height: 4rem;
+    margin-left: 4rem;
+  }
+  .tjbd .xtxx {
+    margin-top: 1.333333rem;
+    font: 1.866666rem/4.266666rem "微软雅黑";
+  }
+  .tjbd input.tj {
+    width: 20.666666rem;
+    font: 2.133333rem/6.133333rem "微软雅黑";
+    margin: 4rem;
+  }
+  
+  .wzdt-cont {
+    padding: 1.333333rem;
+  }
+  .wzdt-cont a.yjlm {
+    margin-left: 1.866666rem;
+    font: 2.666666rem/5.333333rem "微软雅黑";
+  }
+  .wzdt-cont .ejlm {
+    margin-bottom: 2.666666rem;
+  }
+  .wzdt-cont .ejlm a,
+  .wzdt-cont .ejlm span {
+    padding: 0 1.466666rem;
+    font: 2.133333rem/6.666666rem "微软雅黑";
+  }
+  
+  .xl-tab1 {
+    border: 0.533333rem solid #f3f3f3;
+    padding: 0.933333rem 2rem;
+    margin: 1.333333rem;
+  }
+  .xl-tab1 span {
+    display: inline-block;
+    width: 41rem;
+    font: 1.866666rem/4rem "微软雅黑";
+  }
+  .xl-tab1 strong {
+    margin-right: 0.666666rem;
+  }
+  
+  .dczj-list {
+    padding: 1.333333rem 0;
+  }
+  .dczj-list .zt {
+    width: 8rem ;
+    height: 6.666666rem;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font: 1.866666rem/6.666666rem "微软雅黑";
+    margin-right: 1.333333rem;
+  }
+  .dczj-list a {
+    font: 2.133333rem/4.133333rem "微软雅黑";
+  }
+  .dczj-list p {
+    margin-top: 0.866666rem;
+    font: 1.866666rem/2.666666rem "微软雅黑";
+  }
+  .dczj-list p span {
+    margin-right: 2.666666rem;
+  }
+  #swiper2 .swiper-pagination-bullets {
+    bottom: 2px !important;
+  }
+  .tab-more {
+    display: block;
+  }
+  .logo.mb {
+    font: bold 2.733333rem/8.666666rem "微软雅黑";
+  }
+  #page_bar * {
+    font: 2.133333rem/5.333333rem "微软雅黑" !important;
+    height: 5.333333rem;
+  }
+  #page_bar font,
+  #page_bar a,
+  #page_bar select {
+    display: inline-block;
+  }
+  .layui-elem-quote {
+    font: 2.133333rem/3.333333rem "微软雅黑";
+  }
+  .yqlj {
+    font: 2.133333rem/4.933333rem "微软雅黑";
+  }
+  .yqlj a {
+    font: 2.133333rem/4.933333rem "微软雅黑";
+  }
+}
